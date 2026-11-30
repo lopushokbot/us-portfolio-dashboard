@@ -1,13 +1,13 @@
 {
   "meta": {
     "asOf": "2026-11-30",
-    "asOfISO": "2026-11-30T03:31:07.248Z",
-    "pricesAsOf": "November 30, 2026 at 07:31 Dubai",
+    "asOfISO": "2026-11-30T20:30:58.856Z",
+    "pricesAsOf": "December 1, 2026 at 00:30 Dubai",
     "spx": {
-      "t": 23.26,
-      "f": 17.61,
+      "t": 23.43,
+      "f": 17.74,
       "date": "2026-11-30",
-      "level": 7297.49
+      "level": 7352.9
     },
     "universe": "503 S&P 500 members (Wikipedia), GICS sectors",
     "recentReports": [
@@ -135,31 +135,31 @@
       "name": "Information Technology",
       "short": "Info Tech",
       "all": {
-        "t": 25.58,
-        "f": 15.91,
+        "t": 25.83,
+        "f": 16.07,
         "n": 76
       },
       "top": {
-        "t": 26.02,
-        "f": 15.87,
-        "medT": 25.98,
-        "medF": 19.99,
-        "cap": 16964009661403,
-        "share": 0.76,
-        "losersT": 1,
+        "t": 25.5,
+        "f": 15.96,
+        "medT": 32.88,
+        "medF": 19.84,
+        "cap": 16968722022306,
+        "share": 0.75,
+        "losersT": 0,
         "losersF": 0
       },
       "tickers": [
         "AAPL",
-        "MSFT",
         "NVDA",
+        "MSFT",
         "AVGO",
         "MU",
         "AMD",
         "PLTR",
         "CSCO",
         "ORCL",
-        "INTC"
+        "PANW"
       ]
     },
     {
@@ -167,16 +167,16 @@
       "name": "Communication Services",
       "short": "Comm. Services",
       "all": {
-        "t": 16.04,
-        "f": 16.2,
+        "t": 16.51,
+        "f": 16.7,
         "n": 19
       },
       "top": {
-        "t": 16.21,
-        "f": 16.81,
-        "medT": 16.44,
-        "medF": 16.35,
-        "cap": 6320647355746,
+        "t": 16.61,
+        "f": 17.22,
+        "medT": 16.32,
+        "medF": 16.49,
+        "cap": 6475168092642,
         "share": 0.96,
         "losersT": 1,
         "losersF": 0
@@ -199,16 +199,16 @@
       "name": "Consumer Discretionary",
       "short": "Cons. Discretionary",
       "all": {
-        "t": 28.87,
-        "f": 26.15,
+        "t": 29.17,
+        "f": 26.42,
         "n": 47
       },
       "top": {
-        "t": 30.19,
-        "f": 30.92,
-        "medT": 25.66,
-        "medF": 24.7,
-        "cap": 5693687059129,
+        "t": 30.34,
+        "f": 31.09,
+        "medT": 25.11,
+        "medF": 24.35,
+        "cap": 5723252918197,
         "share": 0.81,
         "losersT": 0,
         "losersF": 0
@@ -231,16 +231,16 @@
       "name": "Financials",
       "short": "Financials",
       "all": {
-        "t": 16.93,
-        "f": 15.07,
+        "t": 16.92,
+        "f": 15.06,
         "n": 76
       },
       "top": {
-        "t": 16.7,
-        "f": 16.53,
-        "medT": 13.63,
-        "medF": 12.7,
-        "cap": 4976029521920,
+        "t": 16.68,
+        "f": 16.52,
+        "medT": 13.67,
+        "medF": 12.73,
+        "cap": 4972595271030,
         "share": 0.57,
         "losersT": 0,
         "losersF": 0
@@ -263,16 +263,16 @@
       "name": "Health Care",
       "short": "Health Care",
       "all": {
-        "t": 35.67,
-        "f": 19.32,
+        "t": 35.72,
+        "f": 19.34,
         "n": 60
       },
       "top": {
-        "t": 44.96,
+        "t": 44.98,
         "f": 20.41,
-        "medT": 40.77,
-        "medF": 18.7,
-        "cap": 4170181528254,
+        "medT": 40.93,
+        "medF": 18.55,
+        "cap": 4171936577777,
         "share": 0.6,
         "losersT": 1,
         "losersF": 0
@@ -283,8 +283,8 @@
         "ABBV",
         "MRK",
         "UNH",
-        "AMGN",
         "TMO",
+        "AMGN",
         "GILD",
         "ABT",
         "PFE"
@@ -295,16 +295,16 @@
       "name": "Industrials",
       "short": "Industrials",
       "all": {
-        "t": 26.38,
-        "f": 21.81,
+        "t": 26.59,
+        "f": 21.98,
         "n": 83
       },
       "top": {
-        "t": 26.92,
-        "f": 24.28,
-        "medT": 27.78,
+        "t": 27.19,
+        "f": 24.51,
+        "medT": 27.79,
         "medF": 22.79,
-        "cap": 1955132887993,
+        "cap": 1974690040323,
         "share": 0.36,
         "losersT": 0,
         "losersF": 0
@@ -314,11 +314,11 @@
         "RTX",
         "CAT",
         "GEV",
-        "UNP",
         "DE",
+        "UNP",
         "LMT",
-        "UBER",
         "BA",
+        "UBER",
         "ETN"
       ]
     },
@@ -327,16 +327,16 @@
       "name": "Consumer Staples",
       "short": "Cons. Staples",
       "all": {
-        "t": 32.17,
-        "f": 25.08,
+        "t": 31.72,
+        "f": 24.73,
         "n": 33
       },
       "top": {
-        "t": 32.97,
-        "f": 28.64,
-        "medT": 28.03,
-        "medF": 24.33,
-        "cap": 3228527239449,
+        "t": 32.53,
+        "f": 28.25,
+        "medT": 27.57,
+        "medF": 24.17,
+        "cap": 3185358068609,
         "share": 0.82,
         "losersT": 0,
         "losersF": 0
@@ -359,16 +359,16 @@
       "name": "Energy",
       "short": "Energy",
       "all": {
-        "t": 13.57,
-        "f": 11.25,
+        "t": 13.74,
+        "f": 11.41,
         "n": 21
       },
       "top": {
-        "t": 13.63,
-        "f": 11.44,
-        "medT": 15,
-        "medF": 12.37,
-        "cap": 1826431515861,
+        "t": 13.77,
+        "f": 11.56,
+        "medT": 15.13,
+        "medF": 12.49,
+        "cap": 1845261619584,
         "share": 0.81,
         "losersT": 0,
         "losersF": 0
@@ -391,16 +391,16 @@
       "name": "Utilities",
       "short": "Utilities",
       "all": {
-        "t": 18.16,
-        "f": 16.86,
+        "t": 18.11,
+        "f": 16.81,
         "n": 31
       },
       "top": {
-        "t": 18.87,
-        "f": 18.35,
-        "medT": 19.28,
-        "medF": 18.27,
-        "cap": 810769854414,
+        "t": 18.77,
+        "f": 18.26,
+        "medT": 19.17,
+        "medF": 18.16,
+        "cap": 806780693438,
         "share": 0.58,
         "losersT": 0,
         "losersF": 0
@@ -413,8 +413,8 @@
         "AEP",
         "D",
         "XEL",
-        "SRE",
         "ETR",
+        "SRE",
         "EXC"
       ]
     },
@@ -423,16 +423,16 @@
       "name": "Real Estate",
       "short": "Real Estate",
       "all": {
-        "t": 36.67,
-        "f": 37.86,
+        "t": 36.61,
+        "f": 37.79,
         "n": 30
       },
       "top": {
-        "t": 42.19,
-        "f": 47,
-        "medT": 41.49,
-        "medF": 43.26,
-        "cap": 861096618892,
+        "t": 42.22,
+        "f": 47.03,
+        "medT": 41.37,
+        "medF": 43.4,
+        "cap": 861721306508,
         "share": 0.69,
         "losersT": 1,
         "losersF": 0
@@ -455,16 +455,16 @@
       "name": "Materials",
       "short": "Materials",
       "all": {
-        "t": 28.99,
-        "f": 17.3,
+        "t": 28.87,
+        "f": 17.22,
         "n": 24
       },
       "top": {
-        "t": 24.83,
-        "f": 19.46,
-        "medT": 27.63,
-        "medF": 24.99,
-        "cap": 877284268094,
+        "t": 24.64,
+        "f": 19.3,
+        "medT": 27.2,
+        "medF": 24.69,
+        "cap": 870613144417,
         "share": 0.76,
         "losersT": 0,
         "losersF": 0
@@ -472,8 +472,8 @@
       "tickers": [
         "LIN",
         "NEM",
-        "SHW",
         "ECL",
+        "SHW",
         "FCX",
         "APD",
         "CRH",
@@ -490,7 +490,7 @@
       "sector": "Information Technology",
       "rank": 1,
       "ttmEps": 8.97,
-      "fwdEps": 9.6261,
+      "fwdEps": 9.6283,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -525,66 +525,19 @@
         "fy1End": "2028-09-30",
         "analysts": 35
       },
-      "price": 359.32,
-      "close": 358.54,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:01.000Z",
-      "mcap": 5221704003878
-    },
-    {
-      "t": "MSFT",
-      "name": "Microsoft",
-      "sector": "Information Technology",
-      "rank": 2,
-      "ttmEps": 19.16,
-      "fwdEps": 21.7922,
-      "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-10-28",
-        "next": "2027-01-27",
-        "nextConfirmed": false,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2025-12-31",
-            "eps": 5.16,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-03-31",
-            "eps": 4.27,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-30",
-            "eps": 4.81,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-09-30",
-            "eps": 4.92,
-            "src": "SEC 10-Q"
-          }
-        ],
-        "fy0": 20.0286,
-        "fy0End": "2027-06-30",
-        "fy1": 24.2278,
-        "fy1End": "2028-06-30",
-        "analysts": 33
-      },
-      "price": 495.53,
-      "close": 492.85,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:10.000Z",
-      "mcap": 3679902203540
+      "price": 355.67,
+      "close": 355.67,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 5168661317272
     },
     {
       "t": "NVDA",
       "name": "NVIDIA",
       "sector": "Information Technology",
-      "rank": 3,
+      "rank": 2,
       "ttmEps": 9.31,
-      "fwdEps": 15.4312,
+      "fwdEps": 15.4447,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-17",
@@ -619,11 +572,58 @@
         "fy1End": "2028-01-31",
         "analysts": 55
       },
-      "price": 149.94,
-      "close": 150.49,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:09.000Z",
-      "mcap": 3620601220890
+      "price": 150.36,
+      "close": 150.36,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 3630742811340
+    },
+    {
+      "t": "MSFT",
+      "name": "Microsoft",
+      "sector": "Information Technology",
+      "rank": 3,
+      "ttmEps": 19.16,
+      "fwdEps": 21.8459,
+      "earnings": {
+        "lastQuarter": "Sep 2026",
+        "lastReported": "2026-10-28",
+        "next": "2027-01-27",
+        "nextConfirmed": false,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2025-12-31",
+            "eps": 5.16,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-03-31",
+            "eps": 4.27,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-06-30",
+            "eps": 4.81,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-09-30",
+            "eps": 4.92,
+            "src": "SEC 10-Q"
+          }
+        ],
+        "fy0": 20.0853,
+        "fy0End": "2027-06-30",
+        "fy1": 24.2581,
+        "fy1End": "2028-06-30",
+        "analysts": 33
+      },
+      "price": 488.37,
+      "close": 488.37,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 3626730713759
     },
     {
       "t": "AVGO",
@@ -631,7 +631,7 @@
       "sector": "Information Technology",
       "rank": 4,
       "ttmEps": 7.83,
-      "fwdEps": 19.3265,
+      "fwdEps": 19.3061,
       "earnings": {
         "lastQuarter": "Jul 2026",
         "lastReported": "2026-09-02",
@@ -662,15 +662,15 @@
         ],
         "fy0": 11.654,
         "fy0End": "2026-10-31",
-        "fy1": 19.3265,
+        "fy1": 19.3061,
         "fy1End": "2027-10-31",
         "analysts": 50
       },
-      "price": 316,
-      "close": 312.34,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:03.000Z",
-      "mcap": 1508466996125
+      "price": 327,
+      "close": 327,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 1560977078515
     },
     {
       "t": "MU",
@@ -678,7 +678,7 @@
       "sector": "Information Technology",
       "rank": 5,
       "ttmEps": 74.21,
-      "fwdEps": 182.5667,
+      "fwdEps": 182.1886,
       "earnings": {
         "lastQuarter": "Aug 2026",
         "lastReported": "2026-09-30",
@@ -707,17 +707,17 @@
             "src": "Yahoo"
           }
         ],
-        "fy0": 175.0832,
+        "fy0": 174.8357,
         "fy0End": "2027-08-31",
-        "fy1": 204.9897,
+        "fy1": 203.9942,
         "fy1End": "2028-08-31",
         "analysts": 36
       },
-      "price": 672.38,
-      "close": 646.95,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:10.000Z",
-      "mcap": 763107128117
+      "price": 697.66,
+      "close": 697.66,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 791798252309
     },
     {
       "t": "AMD",
@@ -725,7 +725,7 @@
       "sector": "Information Technology",
       "rank": 6,
       "ttmEps": 4.6,
-      "fwdEps": 16.8028,
+      "fwdEps": 16.8205,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-03",
@@ -756,15 +756,15 @@
         ],
         "fy0": 8.0868,
         "fy0End": "2026-12-31",
-        "fy1": 17.607,
+        "fy1": 17.6062,
         "fy1End": "2027-12-31",
         "analysts": 49
       },
-      "price": 433.4,
-      "close": 424.54,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:01.000Z",
-      "mcap": 717305417973
+      "price": 431.12,
+      "close": 431.12,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 713531892598
     },
     {
       "t": "PLTR",
@@ -772,7 +772,7 @@
       "sector": "Information Technology",
       "rank": 7,
       "ttmEps": 1.43,
-      "fwdEps": 2.4739,
+      "fwdEps": 2.4756,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -807,11 +807,11 @@
         "fy1End": "2027-12-31",
         "analysts": 31
       },
-      "price": 173.84,
-      "close": 172.17,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:55.000Z",
-      "mcap": 418867068729
+      "price": 169.6,
+      "close": 169.6,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 408650774881
     },
     {
       "t": "CSCO",
@@ -819,7 +819,7 @@
       "sector": "Information Technology",
       "rank": 8,
       "ttmEps": 3.76,
-      "fwdEps": 5.6679,
+      "fwdEps": 5.669,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-12",
@@ -854,11 +854,11 @@
         "fy1End": "2028-07-31",
         "analysts": 28
       },
-      "price": 97.7,
-      "close": 97.04,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:24:06.000Z",
-      "mcap": 385177197694
+      "price": 98.18,
+      "close": 98.18,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 387069570589
     },
     {
       "t": "ORCL",
@@ -866,7 +866,7 @@
       "sector": "Information Technology",
       "rank": 9,
       "ttmEps": 6.38,
-      "fwdEps": 9.6108,
+      "fwdEps": 9.6164,
       "earnings": {
         "lastQuarter": "Aug 2026",
         "lastReported": "2026-09-10",
@@ -901,58 +901,58 @@
         "fy1End": "2028-05-31",
         "analysts": 40
       },
-      "price": 108.67,
-      "close": 107.13,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:30:00.000Z",
-      "mcap": 338801332848
+      "price": 110.74,
+      "close": 110.74,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 345255000499
     },
     {
-      "t": "INTC",
-      "name": "Intel",
+      "t": "PANW",
+      "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "rank": 10,
-      "ttmEps": -2.41,
-      "fwdEps": 1.7627,
+      "ttmEps": 0.61,
+      "fwdEps": 3.5641,
       "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-10-29",
-        "next": "2027-01-28",
+        "lastQuarter": "Oct 2026",
+        "lastReported": "2026-11-18",
+        "next": "2027-02-16",
         "nextConfirmed": false,
         "ttmBasis": "4 reported quarters",
         "gaapQuarters": [
           {
-            "end": "2025-12-27",
-            "eps": -0.12,
+            "end": "2026-01-31",
+            "eps": 0.61,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-04-30",
+            "eps": -0.22,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-07-31",
+            "eps": -0.35,
             "src": "Yahoo"
           },
           {
-            "end": "2026-03-28",
-            "eps": -0.73,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-27",
-            "eps": -2.16,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-09-26",
-            "eps": 0.6,
+            "end": "2026-10-31",
+            "eps": 0.57,
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 1.4857,
-        "fy0End": "2026-12-31",
-        "fy1": 1.7883,
-        "fy1End": "2027-12-31",
-        "analysts": 46
+        "fy0": 4.2801,
+        "fy0End": "2027-07-31",
+        "fy1": 2.156,
+        "fy1End": "2028-07-31",
+        "analysts": 20
       },
-      "price": 58.34,
-      "close": 57.4,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:32:08.000Z",
-      "mcap": 310077091609
+      "price": 408.41,
+      "close": 408.41,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 335304610544
     },
     {
       "t": "GOOGL",
@@ -960,7 +960,7 @@
       "sector": "Communication Services",
       "rank": 1,
       "ttmEps": 19.16,
-      "fwdEps": 15.2861,
+      "fwdEps": 15.2799,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -989,17 +989,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 19.5391,
+        "fy0": 19.5394,
         "fy0End": "2026-12-31",
-        "fy1": 14.8937,
+        "fy1": 14.8967,
         "fy1End": "2027-12-31",
-        "analysts": 51
+        "analysts": 52
       },
-      "price": 278.76,
-      "close": 274.96,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:59.000Z",
-      "mcap": 3427075350978
+      "price": 292.01,
+      "close": 292.01,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 3589970580647
     },
     {
       "t": "META",
@@ -1007,7 +1007,7 @@
       "sector": "Communication Services",
       "rank": 2,
       "ttmEps": 29.33,
-      "fwdEps": 33.3839,
+      "fwdEps": 33.3931,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -1042,11 +1042,11 @@
         "fy1End": "2027-12-31",
         "analysts": 56
       },
-      "price": 634.5,
-      "close": 628.96,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:46.000Z",
-      "mcap": 1621935030489
+      "price": 631.49,
+      "close": 631.49,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 1614240714562
     },
     {
       "t": "NFLX",
@@ -1054,7 +1054,7 @@
       "sector": "Communication Services",
       "rank": 3,
       "ttmEps": 3.46,
-      "fwdEps": 3.748,
+      "fwdEps": 3.7484,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-20",
@@ -1089,11 +1089,11 @@
         "fy1End": "2027-12-31",
         "analysts": 44
       },
-      "price": 61.04,
-      "close": 60.93,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:48.000Z",
-      "mcap": 250650137842
+      "price": 61.6,
+      "close": 61.6,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 252949684981
     },
     {
       "t": "DIS",
@@ -1101,7 +1101,7 @@
       "sector": "Communication Services",
       "rank": 4,
       "ttmEps": 5.63,
-      "fwdEps": 7.758,
+      "fwdEps": 7.7598,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-17",
@@ -1136,11 +1136,11 @@
         "fy1End": "2028-09-30",
         "analysts": 21
       },
-      "price": 127.34,
-      "close": 127.24,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:28:12.000Z",
-      "mcap": 217500499736
+      "price": 128.41,
+      "close": 128.41,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 219328110700
     },
     {
       "t": "VZ",
@@ -1148,7 +1148,7 @@
       "sector": "Communication Services",
       "rank": 5,
       "ttmEps": 3.92,
-      "fwdEps": 5.285,
+      "fwdEps": 5.2854,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-26",
@@ -1183,11 +1183,11 @@
         "fy1End": "2027-12-31",
         "analysts": 23
       },
-      "price": 47.59,
-      "close": 47.54,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:16:44.000Z",
-      "mcap": 197241443302
+      "price": 47.07,
+      "close": 47.07,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 195086237466
     },
     {
       "t": "TMUS",
@@ -1195,7 +1195,7 @@
       "sector": "Communication Services",
       "rank": 6,
       "ttmEps": 10.36,
-      "fwdEps": 13.7752,
+      "fwdEps": 13.7807,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -1230,11 +1230,11 @@
         "fy1End": "2027-12-31",
         "analysts": 21
       },
-      "price": 170.3,
-      "close": 170.19,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:52:59.000Z",
-      "mcap": 180394128437
+      "price": 169.12,
+      "close": 169.12,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 179144175225
     },
     {
       "t": "T",
@@ -1242,7 +1242,7 @@
       "sector": "Communication Services",
       "rank": 7,
       "ttmEps": 1.85,
-      "fwdEps": 2.5789,
+      "fwdEps": 2.5793,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -1277,11 +1277,11 @@
         "fy1End": "2027-12-31",
         "analysts": 23
       },
-      "price": 23.2,
-      "close": 23.21,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:54:32.000Z",
-      "mcap": 156286179459
+      "price": 23.14,
+      "close": 23.14,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 155881999424
     },
     {
       "t": "APP",
@@ -1289,7 +1289,7 @@
       "sector": "Communication Services",
       "rank": 8,
       "ttmEps": 14.86,
-      "fwdEps": 20.4011,
+      "fwdEps": 20.4098,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-04",
@@ -1324,11 +1324,11 @@
         "fy1End": "2027-12-31",
         "analysts": 26
       },
-      "price": 404,
-      "close": 399.21,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:27:11.000Z",
-      "mcap": 133854114421
+      "price": 402.95,
+      "close": 402.95,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 133506233757
     },
     {
       "t": "CMCSA",
@@ -1336,7 +1336,7 @@
       "sector": "Communication Services",
       "rank": 9,
       "ttmEps": 3.16,
-      "fwdEps": 3.5181,
+      "fwdEps": 3.5182,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -1371,11 +1371,11 @@
         "fy1End": "2027-12-31",
         "analysts": 21
       },
-      "price": 26.09,
-      "close": 26.08,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:24:01.000Z",
-      "mcap": 92645750574
+      "price": 25.55,
+      "close": 25.55,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:58.000Z",
+      "mcap": 90728202240
     },
     {
       "t": "TTWO",
@@ -1383,7 +1383,7 @@
       "sector": "Communication Services",
       "rank": 10,
       "ttmEps": -1.29,
-      "fwdEps": 5.3593,
+      "fwdEps": 5.212,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-09",
@@ -1412,17 +1412,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 2.9114,
+        "fy0": 2.6065,
         "fy0End": "2027-03-31",
-        "fy1": 6.5698,
+        "fy1": 6.4892,
         "fy1End": "2028-03-31",
         "analysts": 15
       },
-      "price": 230.03,
-      "close": 230.22,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:50.000Z",
-      "mcap": 43064720508
+      "price": 236.8,
+      "close": 236.8,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:59.000Z",
+      "mcap": 44332153640
     },
     {
       "t": "AMZN",
@@ -1430,7 +1430,7 @@
       "sector": "Consumer Discretionary",
       "rank": 1,
       "ttmEps": 12.37,
-      "fwdEps": 10.8502,
+      "fwdEps": 10.8461,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -1465,11 +1465,11 @@
         "fy1End": "2027-12-31",
         "analysts": 58
       },
-      "price": 257.62,
-      "close": 254.12,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:29.000Z",
-      "mcap": 2785680546727
+      "price": 258.27,
+      "close": 258.27,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 2792709164597
     },
     {
       "t": "TSLA",
@@ -1477,7 +1477,7 @@
       "sector": "Consumer Discretionary",
       "rank": 2,
       "ttmEps": 0.91,
-      "fwdEps": 2.127,
+      "fwdEps": 2.1279,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -1512,11 +1512,11 @@
         "fy1End": "2027-12-31",
         "analysts": 33
       },
-      "price": 405.63,
-      "close": 400,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:29.000Z",
-      "mcap": 1603357213262
+      "price": 413.99,
+      "close": 413.99,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:10.000Z",
+      "mcap": 1636402294577
     },
     {
       "t": "HD",
@@ -1524,7 +1524,7 @@
       "sector": "Consumer Discretionary",
       "rank": 3,
       "ttmEps": 14.39,
-      "fwdEps": 15.5669,
+      "fwdEps": 15.5596,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-17",
@@ -1553,17 +1553,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 14.9734,
+        "fy0": 14.9725,
         "fy0End": "2027-01-31",
-        "fy1": 15.6879,
+        "fy1": 15.6776,
         "fy1End": "2028-01-31",
         "analysts": 34
       },
-      "price": 362.89,
-      "close": 362.15,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:28:37.000Z",
-      "mcap": 362110599330
+      "price": 358.23,
+      "close": 358.23,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:59.000Z",
+      "mcap": 357460602978
     },
     {
       "t": "MCD",
@@ -1571,7 +1571,7 @@
       "sector": "Consumer Discretionary",
       "rank": 4,
       "ttmEps": 12.64,
-      "fwdEps": 13.5929,
+      "fwdEps": 13.5943,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-04",
@@ -1606,11 +1606,11 @@
         "fy1End": "2027-12-31",
         "analysts": 31
       },
-      "price": 282.21,
-      "close": 282.62,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:25:30.000Z",
-      "mcap": 199179520404
+      "price": 279.47,
+      "close": 279.47,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 197245676248
     },
     {
       "t": "TJX",
@@ -1618,7 +1618,7 @@
       "sector": "Consumer Discretionary",
       "rank": 5,
       "ttmEps": 5.52,
-      "fwdEps": 5.6174,
+      "fwdEps": 5.6183,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-18",
@@ -1653,11 +1653,11 @@
         "fy1End": "2028-01-31",
         "analysts": 21
       },
-      "price": 144.1,
-      "close": 143.77,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:40:01.000Z",
-      "mcap": 159187902721
+      "price": 139.81,
+      "close": 139.81,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 154448712336
     },
     {
       "t": "LOW",
@@ -1665,7 +1665,7 @@
       "sector": "Consumer Discretionary",
       "rank": 6,
       "ttmEps": 11.93,
-      "fwdEps": 12.6519,
+      "fwdEps": 12.6524,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-18",
@@ -1694,17 +1694,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 12.2531,
+        "fy0": 12.2555,
         "fy0End": "2027-01-31",
-        "fy1": 12.7332,
+        "fy1": 12.7323,
         "fy1End": "2028-01-31",
         "analysts": 33
       },
-      "price": 236.96,
-      "close": 236.46,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:15:54.000Z",
-      "mcap": 132945925326
+      "price": 237.69,
+      "close": 237.69,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:58.000Z",
+      "mcap": 133355486588
     },
     {
       "t": "SBUX",
@@ -1712,7 +1712,7 @@
       "sector": "Consumer Discretionary",
       "rank": 7,
       "ttmEps": 2.21,
-      "fwdEps": 3.2896,
+      "fwdEps": 3.2906,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -1747,11 +1747,11 @@
         "fy1End": "2028-09-30",
         "analysts": 33
       },
-      "price": 108.86,
-      "close": 108.8,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:13:57.000Z",
-      "mcap": 124111284975
+      "price": 109.7,
+      "close": 109.7,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:10.000Z",
+      "mcap": 125068963939
     },
     {
       "t": "BKNG",
@@ -1759,7 +1759,7 @@
       "sector": "Consumer Discretionary",
       "rank": 8,
       "ttmEps": 9.27,
-      "fwdEps": 12.0811,
+      "fwdEps": 12.0847,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-03",
@@ -1773,11 +1773,11 @@
         "fy1End": "2027-12-31",
         "analysts": 29
       },
-      "price": 150.6,
-      "close": 150.39,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:50.000Z",
-      "mcap": 112001405803
+      "price": 149.95,
+      "close": 149.95,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 111518002002
     },
     {
       "t": "MAR",
@@ -1785,7 +1785,7 @@
       "sector": "Consumer Discretionary",
       "rank": 9,
       "ttmEps": 10.02,
-      "fwdEps": 13.3704,
+      "fwdEps": 13.3974,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -1814,17 +1814,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 12.1195,
+        "fy0": 12.1185,
         "fy0End": "2026-12-31",
-        "fy1": 13.4859,
+        "fy1": 13.5124,
         "fy1End": "2027-12-31",
         "analysts": 29
       },
-      "price": 420.42,
-      "close": 421.01,
-      "session": "post",
-      "sessionTime": "2026-11-27T18:06:46.000Z",
-      "mcap": 108260000978
+      "price": 422.1,
+      "close": 422.1,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:49.000Z",
+      "mcap": 108692614671
     },
     {
       "t": "ABNB",
@@ -1832,7 +1832,7 @@
       "sector": "Consumer Discretionary",
       "rank": 10,
       "ttmEps": 5.35,
-      "fwdEps": 6.3238,
+      "fwdEps": 6.3253,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -1867,11 +1867,11 @@
         "fy1End": "2027-12-31",
         "analysts": 38
       },
-      "price": 179.06,
-      "close": 179.16,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:15:59.000Z",
-      "mcap": 106852659603
+      "price": 178.22,
+      "close": 178.22,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:02.000Z",
+      "mcap": 106351400261
     },
     {
       "t": "BRK-B",
@@ -1879,7 +1879,7 @@
       "sector": "Financials",
       "rank": 1,
       "ttmEps": 35.82,
-      "fwdEps": 22.8089,
+      "fwdEps": 22.8091,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-07",
@@ -1893,11 +1893,11 @@
         "fy1End": "2027-12-31",
         "analysts": 3
       },
-      "price": 580.62,
-      "close": 580.79,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:28:42.000Z",
-      "mcap": 1233538318974
+      "price": 577.84,
+      "close": 577.84,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 1227632240713
     },
     {
       "t": "JPM",
@@ -1905,7 +1905,7 @@
       "sector": "Financials",
       "rank": 2,
       "ttmEps": 23.84,
-      "fwdEps": 25.4328,
+      "fwdEps": 25.4361,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -1940,11 +1940,11 @@
         "fy1End": "2027-12-31",
         "analysts": 15
       },
-      "price": 324.6,
-      "close": 322.96,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:25:04.000Z",
-      "mcap": 862010872558
+      "price": 324.21,
+      "close": 324.21,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 860975164799
     },
     {
       "t": "V",
@@ -1952,7 +1952,7 @@
       "sector": "Financials",
       "rank": 3,
       "ttmEps": 12.33,
-      "fwdEps": 15.3875,
+      "fwdEps": 15.3916,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -1987,11 +1987,11 @@
         "fy1End": "2028-09-30",
         "analysts": 32
       },
-      "price": 430.1,
-      "close": 429.56,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:06:24.000Z",
-      "mcap": 802480633892
+      "price": 430.19,
+      "close": 430.19,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 802648517977
     },
     {
       "t": "MA",
@@ -1999,7 +1999,7 @@
       "sector": "Financials",
       "rank": 4,
       "ttmEps": 19.12,
-      "fwdEps": 22.912,
+      "fwdEps": 22.918,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -2034,11 +2034,11 @@
         "fy1End": "2027-12-31",
         "analysts": 41
       },
-      "price": 668.31,
-      "close": 666.96,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:27:56.000Z",
-      "mcap": 582215707848
+      "price": 666.67,
+      "close": 666.67,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 580786985708
     },
     {
       "t": "BAC",
@@ -2046,7 +2046,7 @@
       "sector": "Financials",
       "rank": 5,
       "ttmEps": 4.21,
-      "fwdEps": 5.0348,
+      "fwdEps": 5.0362,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-14",
@@ -2081,11 +2081,11 @@
         "fy1End": "2027-12-31",
         "analysts": 17
       },
-      "price": 49.22,
-      "close": 49.07,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:27:41.000Z",
-      "mcap": 339628282665
+      "price": 48.92,
+      "close": 48.92,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 337558232071
     },
     {
       "t": "MS",
@@ -2093,7 +2093,7 @@
       "sector": "Financials",
       "rank": 6,
       "ttmEps": 12.6,
-      "fwdEps": 13.6001,
+      "fwdEps": 13.6016,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-14",
@@ -2128,11 +2128,11 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 171.93,
-      "close": 170.88,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:45:05.000Z",
-      "mcap": 268734130708
+      "price": 173.02,
+      "close": 173.02,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 270437859328
     },
     {
       "t": "WFC",
@@ -2140,7 +2140,7 @@
       "sector": "Financials",
       "rank": 7,
       "ttmEps": 7.09,
-      "fwdEps": 7.9949,
+      "fwdEps": 7.9962,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -2175,11 +2175,11 @@
         "fy1End": "2027-12-31",
         "analysts": 21
       },
-      "price": 82.42,
-      "close": 82.28,
-      "session": "post",
-      "sessionTime": "2026-11-27T22:00:20.000Z",
-      "mcap": 247412499679
+      "price": 82.03,
+      "close": 82.03,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 246241793937
     },
     {
       "t": "GS",
@@ -2187,7 +2187,7 @@
       "sector": "Financials",
       "rank": 8,
       "ttmEps": 69.55,
-      "fwdEps": 74.4547,
+      "fwdEps": 74.4769,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -2216,17 +2216,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 71.593,
+        "fy0": 71.5792,
         "fy0End": "2026-12-31",
-        "fy1": 74.7187,
+        "fy1": 74.7375,
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 818,
-      "close": 812.87,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:49.000Z",
-      "mcap": 235939493568
+      "price": 830.32,
+      "close": 830.32,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 239493004927
     },
     {
       "t": "AXP",
@@ -2234,7 +2234,7 @@
       "sector": "Financials",
       "rank": 9,
       "ttmEps": 17.76,
-      "fwdEps": 20.0139,
+      "fwdEps": 20.0174,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-23",
@@ -2269,11 +2269,11 @@
         "fy1End": "2027-12-31",
         "analysts": 25
       },
-      "price": 316.7,
-      "close": 316.4,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:26:22.000Z",
-      "mcap": 212363807510
+      "price": 317.2,
+      "close": 317.2,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 212699095752
     },
     {
       "t": "C",
@@ -2281,7 +2281,7 @@
       "sector": "Financials",
       "rank": 10,
       "ttmEps": 10.25,
-      "fwdEps": 12.9227,
+      "fwdEps": 12.9259,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -2316,11 +2316,11 @@
         "fy1End": "2027-12-31",
         "analysts": 12
       },
-      "price": 115.82,
-      "close": 115.59,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:12.000Z",
-      "mcap": 191705774518
+      "price": 117.28,
+      "close": 117.28,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 194122375818
     },
     {
       "t": "LLY",
@@ -2328,7 +2328,7 @@
       "sector": "Health Care",
       "rank": 1,
       "ttmEps": 30.81,
-      "fwdEps": 49.7602,
+      "fwdEps": 49.7904,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -2363,11 +2363,11 @@
         "fy1End": "2027-12-31",
         "analysts": 28
       },
-      "price": 1397.24,
-      "close": 1392.38,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:14:23.000Z",
-      "mcap": 1244584582563
+      "price": 1405.93,
+      "close": 1405.93,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 1252325121660
     },
     {
       "t": "JNJ",
@@ -2375,7 +2375,7 @@
       "sector": "Health Care",
       "rank": 2,
       "ttmEps": 6.6,
-      "fwdEps": 11.5703,
+      "fwdEps": 11.5681,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -2404,17 +2404,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 11.1184,
+        "fy0": 11.1193,
         "fy0End": "2026-12-31",
-        "fy1": 11.612,
+        "fy1": 11.6085,
         "fy1End": "2027-12-31",
         "analysts": 23
       },
-      "price": 275.69,
-      "close": 275.51,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:56:15.000Z",
-      "mcap": 663671398428
+      "price": 273.7,
+      "close": 273.7,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:59.000Z",
+      "mcap": 658880829637
     },
     {
       "t": "ABBV",
@@ -2422,7 +2422,7 @@
       "sector": "Health Care",
       "rank": 3,
       "ttmEps": 5.81,
-      "fwdEps": 16.0291,
+      "fwdEps": 16.0334,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -2457,11 +2457,11 @@
         "fy1End": "2027-12-31",
         "analysts": 29
       },
-      "price": 292.07,
-      "close": 291.88,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:28:54.000Z",
-      "mcap": 516267679408
+      "price": 292.09,
+      "close": 292.09,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 516303055471
     },
     {
       "t": "MRK",
@@ -2469,7 +2469,7 @@
       "sector": "Health Care",
       "rank": 4,
       "ttmEps": 0.97,
-      "fwdEps": 8.4349,
+      "fwdEps": 8.4469,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -2504,11 +2504,11 @@
         "fy1End": "2027-12-31",
         "analysts": 26
       },
-      "price": 141.48,
-      "close": 141.32,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:22:34.000Z",
-      "mcap": 348782963346
+      "price": 142.39,
+      "close": 142.39,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 351026326226
     },
     {
       "t": "UNH",
@@ -2516,7 +2516,7 @@
       "sector": "Health Care",
       "rank": 5,
       "ttmEps": 17.51,
-      "fwdEps": 23.2255,
+      "fwdEps": 23.231,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-13",
@@ -2551,66 +2551,19 @@
         "fy1End": "2027-12-31",
         "analysts": 27
       },
-      "price": 352.92,
-      "close": 351.41,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:39:04.000Z",
-      "mcap": 316224310669
-    },
-    {
-      "t": "AMGN",
-      "name": "Amgen",
-      "sector": "Health Care",
-      "rank": 6,
-      "ttmEps": 17.24,
-      "fwdEps": 24.9928,
-      "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-11-03",
-        "next": "2027-02-02",
-        "nextConfirmed": false,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2025-12-31",
-            "eps": 2.45,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-03-31",
-            "eps": 3.34,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-30",
-            "eps": 4.37,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-09-30",
-            "eps": 7.08,
-            "src": "SEC 10-Q"
-          }
-        ],
-        "fy0": 23.5527,
-        "fy0End": "2026-12-31",
-        "fy1": 25.1257,
-        "fy1End": "2027-12-31",
-        "analysts": 34
-      },
-      "price": 475.16,
-      "close": 474.08,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:16:19.000Z",
-      "mcap": 257019490876
+      "price": 353.18,
+      "close": 353.18,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 316457276730
     },
     {
       "t": "TMO",
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
-      "rank": 7,
+      "rank": 6,
       "ttmEps": 18.96,
-      "fwdEps": 27.5621,
+      "fwdEps": 27.5669,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -2645,11 +2598,58 @@
         "fy1End": "2027-12-31",
         "analysts": 28
       },
-      "price": 683.04,
-      "close": 683.04,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:02:07.000Z",
-      "mcap": 253077159936
+      "price": 689.61,
+      "close": 689.61,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:04.000Z",
+      "mcap": 255511455462
+    },
+    {
+      "t": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "rank": 7,
+      "ttmEps": 17.24,
+      "fwdEps": 24.9958,
+      "earnings": {
+        "lastQuarter": "Sep 2026",
+        "lastReported": "2026-11-03",
+        "next": "2027-02-02",
+        "nextConfirmed": false,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2025-12-31",
+            "eps": 2.45,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-03-31",
+            "eps": 3.34,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-06-30",
+            "eps": 4.37,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-09-30",
+            "eps": 7.08,
+            "src": "SEC 10-Q"
+          }
+        ],
+        "fy0": 23.5527,
+        "fy0End": "2026-12-31",
+        "fy1": 25.1257,
+        "fy1End": "2027-12-31",
+        "analysts": 34
+      },
+      "price": 471.96,
+      "close": 471.96,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 255288584671
     },
     {
       "t": "GILD",
@@ -2657,7 +2657,7 @@
       "sector": "Health Care",
       "rank": 8,
       "ttmEps": -3.16,
-      "fwdEps": 9.1839,
+      "fwdEps": 9.2055,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -2692,11 +2692,11 @@
         "fy1End": "2027-12-31",
         "analysts": 28
       },
-      "price": 177.44,
-      "close": 177,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:51:17.000Z",
-      "mcap": 220085680117
+      "price": 176.06,
+      "close": 176.06,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 218374008742
     },
     {
       "t": "ABT",
@@ -2704,7 +2704,7 @@
       "sector": "Health Care",
       "rank": 9,
       "ttmEps": 2.68,
-      "fwdEps": 5.8954,
+      "fwdEps": 5.8962,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -2739,11 +2739,11 @@
         "fy1End": "2027-12-31",
         "analysts": 27
       },
-      "price": 108.43,
-      "close": 108.07,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:21:25.000Z",
-      "mcap": 187794429671
+      "price": 106.51,
+      "close": 106.51,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 184469107727
     },
     {
       "t": "PFE",
@@ -2751,7 +2751,7 @@
       "sector": "Health Care",
       "rank": 10,
       "ttmEps": 0.7,
-      "fwdEps": 2.9615,
+      "fwdEps": 2.9613,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-03",
@@ -2786,11 +2786,11 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 28.54,
-      "close": 28.52,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:12:19.000Z",
-      "mcap": 162673833240
+      "price": 28.65,
+      "close": 28.65,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 163300811451
     },
     {
       "t": "GE",
@@ -2798,7 +2798,7 @@
       "sector": "Industrials",
       "rank": 1,
       "ttmEps": 8.67,
-      "fwdEps": 9.8058,
+      "fwdEps": 9.8093,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-20",
@@ -2833,11 +2833,11 @@
         "fy1End": "2027-12-31",
         "analysts": 12
       },
-      "price": 325.71,
-      "close": 323.94,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:22:01.000Z",
-      "mcap": 336573060068
+      "price": 332.09,
+      "close": 332.09,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 343165822896
     },
     {
       "t": "RTX",
@@ -2845,7 +2845,7 @@
       "sector": "Industrials",
       "rank": 2,
       "ttmEps": 6.16,
-      "fwdEps": 8.0605,
+      "fwdEps": 8.0613,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-20",
@@ -2880,11 +2880,11 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 198.48,
-      "close": 198.48,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:09:59.000Z",
-      "mcap": 267836948480
+      "price": 198.94,
+      "close": 198.94,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 268457693132
     },
     {
       "t": "CAT",
@@ -2892,7 +2892,7 @@
       "sector": "Industrials",
       "rank": 3,
       "ttmEps": 25.49,
-      "fwdEps": 31.7476,
+      "fwdEps": 31.7575,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -2927,11 +2927,11 @@
         "fy1End": "2027-12-31",
         "analysts": 27
       },
-      "price": 568.39,
-      "close": 561.74,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:20:47.000Z",
-      "mcap": 260091954107
+      "price": 575.38,
+      "close": 575.38,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:04.000Z",
+      "mcap": 263290533432
     },
     {
       "t": "GEV",
@@ -2939,7 +2939,7 @@
       "sector": "Industrials",
       "rank": 4,
       "ttmEps": 38.11,
-      "fwdEps": 26.7048,
+      "fwdEps": 26.694,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -2974,19 +2974,66 @@
         "fy1End": "2027-12-31",
         "analysts": 25
       },
-      "price": 749.59,
-      "close": 735.31,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:25:08.000Z",
-      "mcap": 198399291991
+      "price": 771.46,
+      "close": 771.46,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 204187771483
+    },
+    {
+      "t": "DE",
+      "name": "Deere",
+      "sector": "Industrials",
+      "rank": 5,
+      "ttmEps": 17.96,
+      "fwdEps": 20.278,
+      "earnings": {
+        "lastQuarter": "Oct 2026",
+        "lastReported": "2026-11-25",
+        "next": "2027-02-11",
+        "nextConfirmed": false,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2026-02-01",
+            "eps": 2.42,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-05-03",
+            "eps": 6.55,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-08-02",
+            "eps": 5.1,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-11-02",
+            "eps": 3.89,
+            "src": "SEC 8-K"
+          }
+        ],
+        "fy0": 19.6832,
+        "fy0End": "2027-10-31",
+        "fy1": 26.6669,
+        "fy1End": "2028-10-31",
+        "analysts": 20
+      },
+      "price": 661.73,
+      "close": 661.73,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 178419218308
     },
     {
       "t": "UNP",
       "name": "Union Pacific",
       "sector": "Industrials",
-      "rank": 5,
+      "rank": 6,
       "ttmEps": 12.83,
-      "fwdEps": 14.2906,
+      "fwdEps": 14.2929,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -3021,58 +3068,11 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 299.43,
-      "close": 297.89,
-      "session": "post",
-      "sessionTime": "2026-11-27T21:07:15.000Z",
-      "mcap": 177936417786
-    },
-    {
-      "t": "DE",
-      "name": "Deere",
-      "sector": "Industrials",
-      "rank": 6,
-      "ttmEps": 17.96,
-      "fwdEps": 20.1471,
-      "earnings": {
-        "lastQuarter": "Oct 2026",
-        "lastReported": "2026-11-25",
-        "next": "2027-02-11",
-        "nextConfirmed": false,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2026-02-01",
-            "eps": 2.42,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-05-03",
-            "eps": 6.55,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-08-02",
-            "eps": 5.1,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-11-02",
-            "eps": 3.89,
-            "src": "SEC 8-K"
-          }
-        ],
-        "fy0": 19.5377,
-        "fy0End": "2027-10-31",
-        "fy1": 26.8599,
-        "fy1End": "2028-10-31",
-        "analysts": 19
-      },
-      "price": 654.23,
-      "close": 654.24,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:15:12.000Z",
-      "mcap": 176397032386
+      "price": 298.83,
+      "close": 298.83,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 177579846028
     },
     {
       "t": "LMT",
@@ -3080,7 +3080,7 @@
       "sector": "Industrials",
       "rank": 7,
       "ttmEps": 28.15,
-      "fwdEps": 33.0695,
+      "fwdEps": 33.0747,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -3115,66 +3115,19 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 606.21,
-      "close": 605.88,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:52:26.000Z",
-      "mcap": 140037321579
-    },
-    {
-      "t": "UBER",
-      "name": "Uber Technologies",
-      "sector": "Industrials",
-      "rank": 8,
-      "ttmEps": 1.69,
-      "fwdEps": 4.2396,
-      "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-11-04",
-        "next": "2027-02-03",
-        "nextConfirmed": false,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2025-12-31",
-            "eps": 0.14,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-03-31",
-            "eps": 0.13,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-30",
-            "eps": 1.17,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-09-30",
-            "eps": 0.25,
-            "src": "SEC 10-Q"
-          }
-        ],
-        "fy0": 2.59,
-        "fy0End": "2026-12-31",
-        "fy1": 4.3918,
-        "fy1End": "2027-12-31",
-        "analysts": 37
-      },
-      "price": 66.91,
-      "close": 66.63,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:27:37.000Z",
-      "mcap": 136623394284
+      "price": 608.33,
+      "close": 608.33,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:01.000Z",
+      "mcap": 140527059431
     },
     {
       "t": "BA",
       "name": "Boeing",
       "sector": "Industrials",
-      "rank": 9,
+      "rank": 8,
       "ttmEps": 9.19,
-      "fwdEps": 1.7231,
+      "fwdEps": 1.7311,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -3209,11 +3162,58 @@
         "fy1End": "2027-12-31",
         "analysts": 15
       },
-      "price": 167.87,
-      "close": 167.24,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:23:33.000Z",
-      "mcap": 133028575702
+      "price": 171.4,
+      "close": 171.4,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 135825912218
+    },
+    {
+      "t": "UBER",
+      "name": "Uber Technologies",
+      "sector": "Industrials",
+      "rank": 9,
+      "ttmEps": 1.69,
+      "fwdEps": 4.243,
+      "earnings": {
+        "lastQuarter": "Sep 2026",
+        "lastReported": "2026-11-04",
+        "next": "2027-02-03",
+        "nextConfirmed": false,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2025-12-31",
+            "eps": 0.14,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-03-31",
+            "eps": 0.13,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-06-30",
+            "eps": 1.17,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-09-30",
+            "eps": 0.25,
+            "src": "SEC 10-Q"
+          }
+        ],
+        "fy0": 2.59,
+        "fy0End": "2026-12-31",
+        "fy1": 4.3918,
+        "fy1End": "2027-12-31",
+        "analysts": 37
+      },
+      "price": 65.9,
+      "close": 65.9,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 134561092851
     },
     {
       "t": "ETN",
@@ -3221,7 +3221,7 @@
       "sector": "Industrials",
       "rank": 10,
       "ttmEps": 10.01,
-      "fwdEps": 16.2644,
+      "fwdEps": 16.2697,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-03",
@@ -3256,11 +3256,11 @@
         "fy1End": "2027-12-31",
         "analysts": 21
       },
-      "price": 330.01,
-      "close": 325.92,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:49.000Z",
-      "mcap": 128208891610
+      "price": 331.21,
+      "close": 331.21,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 128675090544
     },
     {
       "t": "WMT",
@@ -3268,7 +3268,7 @@
       "sector": "Consumer Staples",
       "rank": 1,
       "ttmEps": 2.62,
-      "fwdEps": 3.1693,
+      "fwdEps": 3.17,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-19",
@@ -3303,11 +3303,11 @@
         "fy1End": "2028-01-31",
         "analysts": 43
       },
-      "price": 133.01,
-      "close": 133.13,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:48.000Z",
-      "mcap": 1055267610718
+      "price": 130.3,
+      "close": 130.3,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 1033767072775
     },
     {
       "t": "COST",
@@ -3315,7 +3315,7 @@
       "sector": "Consumer Staples",
       "rank": 2,
       "ttmEps": 20.97,
-      "fwdEps": 23.4153,
+      "fwdEps": 23.4198,
       "earnings": {
         "lastQuarter": "Aug 2026",
         "lastReported": "2026-09-24",
@@ -3329,11 +3329,11 @@
         "fy1End": "2028-08-31",
         "analysts": 32
       },
-      "price": 1099.48,
-      "close": 1097.81,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:04:00.000Z",
-      "mcap": 487211886282
+      "price": 1086.08,
+      "close": 1086.08,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 481273913802
     },
     {
       "t": "KO",
@@ -3341,7 +3341,7 @@
       "sector": "Consumer Staples",
       "rank": 3,
       "ttmEps": 3.4,
-      "fwdEps": 3.5192,
+      "fwdEps": 3.5195,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -3376,11 +3376,11 @@
         "fy1End": "2027-12-31",
         "analysts": 26
       },
-      "price": 97.44,
-      "close": 97.4,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:31:55.000Z",
-      "mcap": 419177376835
+      "price": 96.59,
+      "close": 96.59,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 415520724211
     },
     {
       "t": "PG",
@@ -3388,7 +3388,7 @@
       "sector": "Consumer Staples",
       "rank": 4,
       "ttmEps": 6.64,
-      "fwdEps": 7.1667,
+      "fwdEps": 7.1694,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -3419,15 +3419,15 @@
         ],
         "fy0": 6.9789,
         "fy0End": "2027-06-30",
-        "fy1": 7.426,
+        "fy1": 7.4305,
         "fy1End": "2028-06-30",
         "analysts": 20
       },
-      "price": 172.69,
-      "close": 172.86,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:29:58.000Z",
-      "mcap": 400257953587
+      "price": 173.42,
+      "close": 173.42,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 401949941207
     },
     {
       "t": "PM",
@@ -3435,7 +3435,7 @@
       "sector": "Consumer Staples",
       "rank": 5,
       "ttmEps": 6.85,
-      "fwdEps": 8.9672,
+      "fwdEps": 8.9685,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -3470,11 +3470,11 @@
         "fy1End": "2027-12-31",
         "analysts": 17
       },
-      "price": 187.75,
-      "close": 187.8,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:24:10.000Z",
-      "mcap": 292637595410
+      "price": 183.15,
+      "close": 183.15,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 285467770880
     },
     {
       "t": "PEP",
@@ -3482,7 +3482,7 @@
       "sector": "Consumer Staples",
       "rank": 6,
       "ttmEps": 7.99,
-      "fwdEps": 8.5773,
+      "fwdEps": 8.5777,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-08",
@@ -3496,11 +3496,11 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 144.6,
-      "close": 144.6,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:26:37.000Z",
-      "mcap": 197052366848
+      "price": 142.36,
+      "close": 142.36,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 193999826886
     },
     {
       "t": "MO",
@@ -3508,7 +3508,7 @@
       "sector": "Consumer Staples",
       "rank": 7,
       "ttmEps": 4.85,
-      "fwdEps": 5.9155,
+      "fwdEps": 5.916,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -3543,11 +3543,11 @@
         "fy1End": "2027-12-31",
         "analysts": 9
       },
-      "price": 76.98,
-      "close": 76.89,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:07:43.000Z",
-      "mcap": 128051372553
+      "price": 76.54,
+      "close": 76.54,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 127319469566
     },
     {
       "t": "MDLZ",
@@ -3555,7 +3555,7 @@
       "sector": "Consumer Staples",
       "rank": 8,
       "ttmEps": 3.17,
-      "fwdEps": 3.3371,
+      "fwdEps": 3.3377,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -3590,11 +3590,11 @@
         "fy1End": "2027-12-31",
         "analysts": 23
       },
-      "price": 67.63,
-      "close": 67.77,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:27:29.000Z",
-      "mcap": 85608644781
+      "price": 67.15,
+      "close": 67.15,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 85001040482
     },
     {
       "t": "MNST",
@@ -3602,7 +3602,7 @@
       "sector": "Consumer Staples",
       "rank": 9,
       "ttmEps": 1.105,
-      "fwdEps": 1.2686,
+      "fwdEps": 1.2688,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -3637,11 +3637,11 @@
         "fy1End": "2027-12-31",
         "analysts": 13
       },
-      "price": 42.64,
-      "close": 42.59,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:02:23.000Z",
-      "mcap": 83468310158
+      "price": 42.18,
+      "close": 42.18,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 82567856128
     },
     {
       "t": "CL",
@@ -3649,7 +3649,7 @@
       "sector": "Consumer Staples",
       "rank": 10,
       "ttmEps": 2.55,
-      "fwdEps": 4.0876,
+      "fwdEps": 4.0879,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -3684,11 +3684,11 @@
         "fy1End": "2027-12-31",
         "analysts": 20
       },
-      "price": 100.38,
-      "close": 99.76,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:00:12.000Z",
-      "mcap": 79794122277
+      "price": 98.74,
+      "close": 98.74,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:03.000Z",
+      "mcap": 78490452672
     },
     {
       "t": "XOM",
@@ -3696,7 +3696,7 @@
       "sector": "Energy",
       "rank": 1,
       "ttmEps": 9.73,
-      "fwdEps": 12.5862,
+      "fwdEps": 12.5858,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -3725,17 +3725,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 13.6799,
+        "fy0": 13.7034,
         "fy0End": "2026-12-31",
         "fy1": 12.4852,
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 161,
-      "close": 160.18,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:30:13.000Z",
-      "mcap": 656754807622
+      "price": 162.86,
+      "close": 162.86,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 664342155692
     },
     {
       "t": "CVX",
@@ -3743,7 +3743,7 @@
       "sector": "Energy",
       "rank": 2,
       "ttmEps": 13.67,
-      "fwdEps": 16.6265,
+      "fwdEps": 16.6332,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -3772,17 +3772,17 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 18.2833,
+        "fy0": 18.3174,
         "fy0End": "2026-12-31",
-        "fy1": 16.4736,
+        "fy1": 16.4817,
         "fy1End": "2027-12-31",
         "analysts": 26
       },
-      "price": 213.22,
-      "close": 212.45,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:13:40.000Z",
-      "mcap": 416046304547
+      "price": 213.69,
+      "close": 213.69,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:59.000Z",
+      "mcap": 416963393969
     },
     {
       "t": "COP",
@@ -3790,7 +3790,7 @@
       "sector": "Energy",
       "rank": 3,
       "ttmEps": 9.52,
-      "fwdEps": 11.4662,
+      "fwdEps": 11.4651,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -3825,11 +3825,11 @@
         "fy1End": "2027-12-31",
         "analysts": 26
       },
-      "price": 137.1,
-      "close": 136.8,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:30:57.000Z",
-      "mcap": 162098138346
+      "price": 139.2,
+      "close": 139.2,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 164581056198
     },
     {
       "t": "MPC",
@@ -3837,7 +3837,7 @@
       "sector": "Energy",
       "rank": 4,
       "ttmEps": 51.17,
-      "fwdEps": 58.4755,
+      "fwdEps": 58.4563,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-03",
@@ -3872,11 +3872,11 @@
         "fy1End": "2027-12-31",
         "analysts": 18
       },
-      "price": 362.02,
-      "close": 359.8,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:05:28.000Z",
-      "mcap": 98571627987
+      "price": 370.45,
+      "close": 370.45,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 100866963734
     },
     {
       "t": "PSX",
@@ -3884,7 +3884,7 @@
       "sector": "Energy",
       "rank": 5,
       "ttmEps": 31.31,
-      "fwdEps": 31.4679,
+      "fwdEps": 31.4612,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -3919,11 +3919,11 @@
         "fy1End": "2027-12-31",
         "analysts": 20
       },
-      "price": 242.63,
-      "close": 242.12,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:21:52.000Z",
-      "mcap": 94643251517
+      "price": 245.54,
+      "close": 245.54,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 95778362832
     },
     {
       "t": "VLO",
@@ -3931,7 +3931,7 @@
       "sector": "Energy",
       "rank": 6,
       "ttmEps": 44.46,
-      "fwdEps": 50.6932,
+      "fwdEps": 50.674,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -3966,11 +3966,11 @@
         "fy1End": "2027-12-31",
         "analysts": 18
       },
-      "price": 331.02,
-      "close": 329.39,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:31:51.000Z",
-      "mcap": 92316327301
+      "price": 338.28,
+      "close": 338.28,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 94341013681
     },
     {
       "t": "WMB",
@@ -3978,7 +3978,7 @@
       "sector": "Energy",
       "rank": 7,
       "ttmEps": 2.54,
-      "fwdEps": 2.5355,
+      "fwdEps": 2.5358,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -4013,11 +4013,11 @@
         "fy1End": "2027-12-31",
         "analysts": 16
       },
-      "price": 67.2,
-      "close": 67.13,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:20:11.000Z",
-      "mcap": 84013603899
+      "price": 67.97,
+      "close": 67.97,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 84976269371
     },
     {
       "t": "EOG",
@@ -4025,7 +4025,7 @@
       "sector": "Energy",
       "rank": 8,
       "ttmEps": 15.48,
-      "fwdEps": 17.1627,
+      "fwdEps": 17.1592,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -4060,11 +4060,11 @@
         "fy1End": "2027-12-31",
         "analysts": 29
       },
-      "price": 148.84,
-      "close": 148.7,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:22:49.000Z",
-      "mcap": 77171194386
+      "price": 152.3,
+      "close": 152.3,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 78965148804
     },
     {
       "t": "SLB",
@@ -4072,7 +4072,7 @@
       "sector": "Energy",
       "rank": 9,
       "ttmEps": 2.06,
-      "fwdEps": 3.0154,
+      "fwdEps": 3.0166,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-23",
@@ -4107,11 +4107,11 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 49.71,
-      "close": 49.62,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:01:17.000Z",
-      "mcap": 73373426848
+      "price": 49.46,
+      "close": 49.46,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 73004423876
     },
     {
       "t": "KMI",
@@ -4119,7 +4119,7 @@
       "sector": "Energy",
       "rank": 10,
       "ttmEps": 1.62,
-      "fwdEps": 1.5427,
+      "fwdEps": 1.5424,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -4150,15 +4150,15 @@
         ],
         "fy0": 1.5795,
         "fy0End": "2026-12-31",
-        "fy1": 1.5393,
+        "fy1": 1.5391,
         "fy1End": "2027-12-31",
         "analysts": 21
       },
       "price": 32.07,
       "close": 32.07,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:00:00.000Z",
-      "mcap": 71442833408
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 71442831427
     },
     {
       "t": "NEE",
@@ -4166,7 +4166,7 @@
       "sector": "Utilities",
       "rank": 1,
       "ttmEps": 5.5467,
-      "fwdEps": 4.3402,
+      "fwdEps": 4.3409,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-21",
@@ -4201,11 +4201,11 @@
         "fy1End": "2027-12-31",
         "analysts": 23
       },
-      "price": 85,
-      "close": 84.95,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:25:05.000Z",
-      "mcap": 178271018521
+      "price": 85.21,
+      "close": 85.21,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 178711450126
     },
     {
       "t": "SO",
@@ -4213,7 +4213,7 @@
       "sector": "Utilities",
       "rank": 2,
       "ttmEps": 4.37,
-      "fwdEps": 4.9213,
+      "fwdEps": 4.9218,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -4248,11 +4248,11 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 95.43,
-      "close": 95.04,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:46:07.000Z",
-      "mcap": 111105429222
+      "price": 94.4,
+      "close": 94.4,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 109906235933
     },
     {
       "t": "DUK",
@@ -4260,7 +4260,7 @@
       "sector": "Utilities",
       "rank": 3,
       "ttmEps": 6.84,
-      "fwdEps": 7.1337,
+      "fwdEps": 7.1345,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -4295,11 +4295,11 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 131.91,
-      "close": 131.91,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:01:19.000Z",
-      "mcap": 102851321856
+      "price": 131.06,
+      "close": 131.06,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 102188576923
     },
     {
       "t": "CEG",
@@ -4307,7 +4307,7 @@
       "sector": "Utilities",
       "rank": 4,
       "ttmEps": 12.48,
-      "fwdEps": 13.3312,
+      "fwdEps": 13.3328,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-09",
@@ -4342,11 +4342,11 @@
         "fy1End": "2027-12-31",
         "analysts": 21
       },
-      "price": 240.5,
-      "close": 238.1,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:24:42.000Z",
-      "mcap": 84561848797
+      "price": 239.27,
+      "close": 239.27,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 84129364299
     },
     {
       "t": "AEP",
@@ -4354,7 +4354,7 @@
       "sector": "Utilities",
       "rank": 5,
       "ttmEps": 6.13,
-      "fwdEps": 6.8652,
+      "fwdEps": 6.8661,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -4389,11 +4389,11 @@
         "fy1End": "2027-12-31",
         "analysts": 19
       },
-      "price": 127.71,
-      "close": 127.67,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T02:52:06.000Z",
-      "mcap": 69541460542
+      "price": 127,
+      "close": 127,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 69154846376
     },
     {
       "t": "D",
@@ -4401,7 +4401,7 @@
       "sector": "Utilities",
       "rank": 6,
       "ttmEps": 3.01,
-      "fwdEps": 3.8011,
+      "fwdEps": 3.8015,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -4436,11 +4436,11 @@
         "fy1End": "2027-12-31",
         "analysts": 17
       },
-      "price": 67.94,
-      "close": 67.94,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:17:21.000Z",
-      "mcap": 59757723648
+      "price": 68.19,
+      "close": 68.19,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 59977611040
     },
     {
       "t": "XEL",
@@ -4448,7 +4448,7 @@
       "sector": "Utilities",
       "rank": 7,
       "ttmEps": 4.29,
-      "fwdEps": 4.5359,
+      "fwdEps": 4.5367,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -4483,66 +4483,19 @@
         "fy1End": "2027-12-31",
         "analysts": 19
       },
-      "price": 81.82,
-      "close": 81.47,
-      "session": "post",
-      "sessionTime": "2026-11-27T21:20:16.000Z",
-      "mcap": 52518165168
-    },
-    {
-      "t": "SRE",
-      "name": "Sempra",
-      "sector": "Utilities",
-      "rank": 8,
-      "ttmEps": 4.67,
-      "fwdEps": 5.4748,
-      "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-11-05",
-        "next": "2027-02-04",
-        "nextConfirmed": false,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2025-12-31",
-            "eps": 0.54,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-03-31",
-            "eps": 1.58,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-30",
-            "eps": 1.21,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-09-30",
-            "eps": 1.34,
-            "src": "Yahoo"
-          }
-        ],
-        "fy0": 5.2005,
-        "fy0End": "2026-12-31",
-        "fy1": 5.5001,
-        "fy1End": "2027-12-31",
-        "analysts": 18
-      },
-      "price": 79.5,
-      "close": 79.05,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:23:36.000Z",
-      "mcap": 52002511792
+      "price": 80.79,
+      "close": 80.79,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 51857035264
     },
     {
       "t": "ETR",
       "name": "Entergy",
       "sector": "Utilities",
-      "rank": 9,
+      "rank": 8,
       "ttmEps": 4.35,
-      "fwdEps": 5.0537,
+      "fwdEps": 5.0551,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -4577,11 +4530,58 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 108.45,
-      "close": 107.95,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:00:58.000Z",
-      "mcap": 51820349456
+      "price": 107.99,
+      "close": 107.99,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 51600552547
+    },
+    {
+      "t": "SRE",
+      "name": "Sempra",
+      "sector": "Utilities",
+      "rank": 9,
+      "ttmEps": 4.67,
+      "fwdEps": 5.4754,
+      "earnings": {
+        "lastQuarter": "Sep 2026",
+        "lastReported": "2026-11-05",
+        "next": "2027-02-04",
+        "nextConfirmed": false,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2025-12-31",
+            "eps": 0.54,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-03-31",
+            "eps": 1.58,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-06-30",
+            "eps": 1.21,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-09-30",
+            "eps": 1.34,
+            "src": "Yahoo"
+          }
+        ],
+        "fy0": 5.2005,
+        "fy0End": "2026-12-31",
+        "fy1": 5.5001,
+        "fy1End": "2027-12-31",
+        "analysts": 18
+      },
+      "price": 78.85,
+      "close": 78.85,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:03.000Z",
+      "mcap": 51577329838
     },
     {
       "t": "EXC",
@@ -4589,7 +4589,7 @@
       "sector": "Utilities",
       "rank": 10,
       "ttmEps": 2.57,
-      "fwdEps": 3.0093,
+      "fwdEps": 3.0096,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-30",
@@ -4624,11 +4624,11 @@
         "fy1End": "2027-12-31",
         "analysts": 20
       },
-      "price": 46.71,
-      "close": 46.66,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:40:34.000Z",
-      "mcap": 48340025412
+      "price": 46.07,
+      "close": 46.07,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 47677691092
     },
     {
       "t": "WELL",
@@ -4636,7 +4636,7 @@
       "sector": "Real Estate",
       "rank": 1,
       "ttmEps": 2.31,
-      "fwdEps": 2.9551,
+      "fwdEps": 2.9556,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-26",
@@ -4671,11 +4671,11 @@
         "fy1End": "2027-12-31",
         "analysts": 2
       },
-      "price": 249.69,
-      "close": 249.69,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:01:00.000Z",
-      "mcap": 183175053312
+      "price": 248.27,
+      "close": 248.27,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 182133318640
     },
     {
       "t": "PLD",
@@ -4683,7 +4683,7 @@
       "sector": "Real Estate",
       "rank": 2,
       "ttmEps": 4.53,
-      "fwdEps": 3.6331,
+      "fwdEps": 3.6324,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-15",
@@ -4718,11 +4718,11 @@
         "fy1End": "2027-12-31",
         "analysts": 4
       },
-      "price": 126.15,
-      "close": 126.95,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:01:18.000Z",
-      "mcap": 122651981123
+      "price": 127.74,
+      "close": 127.74,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:00.000Z",
+      "mcap": 124197893803
     },
     {
       "t": "EQIX",
@@ -4730,7 +4730,7 @@
       "sector": "Real Estate",
       "rank": 3,
       "ttmEps": 16.65,
-      "fwdEps": 20.5296,
+      "fwdEps": 20.5334,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -4765,11 +4765,11 @@
         "fy1End": "2027-12-31",
         "analysts": 6
       },
-      "price": 988.24,
-      "close": 984.87,
-      "session": "post",
-      "sessionTime": "2026-11-27T21:07:16.000Z",
-      "mcap": 97824215143
+      "price": 1000.32,
+      "close": 1000.32,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:43.000Z",
+      "mcap": 99019989980
     },
     {
       "t": "SPG",
@@ -4777,7 +4777,7 @@
       "sector": "Real Estate",
       "rank": 4,
       "ttmEps": 13.86,
-      "fwdEps": 6.7272,
+      "fwdEps": 6.7284,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -4812,11 +4812,11 @@
         "fy1End": "2027-12-31",
         "analysts": 3
       },
-      "price": 236.75,
-      "close": 235.27,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:19:42.000Z",
-      "mcap": 89617969352
+      "price": 234.96,
+      "close": 234.96,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:57.000Z",
+      "mcap": 88940391541
     },
     {
       "t": "AMT",
@@ -4859,11 +4859,11 @@
         "fy1End": "2027-12-31",
         "analysts": 10
       },
-      "price": 184,
-      "close": 184.93,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:45:04.000Z",
-      "mcap": 85332492797
+      "price": 185.91,
+      "close": 185.91,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:03.000Z",
+      "mcap": 86218280233
     },
     {
       "t": "DLR",
@@ -4871,7 +4871,7 @@
       "sector": "Real Estate",
       "rank": 6,
       "ttmEps": 2.39,
-      "fwdEps": 2.9263,
+      "fwdEps": 2.9255,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -4906,11 +4906,11 @@
         "fy1End": "2027-12-31",
         "analysts": 5
       },
-      "price": 167.16,
-      "close": 167.16,
-      "session": "post",
-      "sessionTime": "2026-11-27T18:17:43.000Z",
-      "mcap": 64355078144
+      "price": 166.33,
+      "close": 166.33,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 64035534787
     },
     {
       "t": "PSA",
@@ -4918,7 +4918,7 @@
       "sector": "Real Estate",
       "rank": 7,
       "ttmEps": 9.55,
-      "fwdEps": 8.8094,
+      "fwdEps": 8.8102,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-26",
@@ -4953,11 +4953,11 @@
         "fy1End": "2027-12-31",
         "analysts": 5
       },
-      "price": 338.2,
-      "close": 338.2,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:35:44.000Z",
-      "mcap": 63190458368
+      "price": 335.59,
+      "close": 335.59,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:35.000Z",
+      "mcap": 62702797603
     },
     {
       "t": "O",
@@ -5000,11 +5000,11 @@
         "fy1End": "2027-12-31",
         "analysts": 3
       },
-      "price": 60.16,
-      "close": 60.51,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:02:08.000Z",
-      "mcap": 57373318712
+      "price": 59.98,
+      "close": 59.98,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:10.000Z",
+      "mcap": 57201659215
     },
     {
       "t": "VMRK",
@@ -5012,7 +5012,7 @@
       "sector": "Real Estate",
       "rank": 9,
       "ttmEps": -0.3111,
-      "fwdEps": 0.2539,
+      "fwdEps": 0.2573,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -5047,11 +5047,11 @@
         "fy1End": "2027-12-31",
         "analysts": 8
       },
-      "price": 64.51,
-      "close": 65.56,
-      "session": "post",
-      "sessionTime": "2026-11-27T20:58:10.000Z",
-      "mcap": 49982251900
+      "price": 65.4,
+      "close": 65.4,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:08.000Z",
+      "mcap": 50671819107
     },
     {
       "t": "VTR",
@@ -5059,7 +5059,7 @@
       "sector": "Real Estate",
       "rank": 10,
       "ttmEps": 0.53,
-      "fwdEps": 0.6148,
+      "fwdEps": 0.6151,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -5094,11 +5094,11 @@
         "fy1End": "2027-12-31",
         "analysts": 2
       },
-      "price": 90,
-      "close": 88.59,
-      "session": "post",
-      "sessionTime": "2026-11-27T21:17:31.000Z",
-      "mcap": 47593800041
+      "price": 88.12,
+      "close": 88.12,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:04.000Z",
+      "mcap": 46599621599
     },
     {
       "t": "LIN",
@@ -5106,7 +5106,7 @@
       "sector": "Materials",
       "rank": 1,
       "ttmEps": 15.05,
-      "fwdEps": 18.2465,
+      "fwdEps": 18.2655,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -5137,15 +5137,15 @@
         ],
         "fy0": 17.91,
         "fy0End": "2026-12-31",
-        "fy1": 18.2775,
+        "fy1": 18.2975,
         "fy1End": "2027-12-31",
         "analysts": 10
       },
-      "price": 533.45,
-      "close": 532.61,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:42:40.000Z",
-      "mcap": 244898234523
+      "price": 530.72,
+      "close": 530.72,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 243644927425
     },
     {
       "t": "NEM",
@@ -5153,7 +5153,7 @@
       "sector": "Materials",
       "rank": 2,
       "ttmEps": 8.6,
-      "fwdEps": 9.6849,
+      "fwdEps": 9.686,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -5188,66 +5188,19 @@
         "fy1End": "2027-12-31",
         "analysts": 9
       },
-      "price": 108.53,
-      "close": 106.87,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:29:54.000Z",
-      "mcap": 112783644361
-    },
-    {
-      "t": "SHW",
-      "name": "Sherwin-Williams",
-      "sector": "Materials",
-      "rank": 3,
-      "ttmEps": 10.88,
-      "fwdEps": 13.0737,
-      "earnings": {
-        "lastQuarter": "Sep 2026",
-        "lastReported": "2026-10-27",
-        "next": "2027-01-26",
-        "nextConfirmed": true,
-        "ttmBasis": "4 reported quarters",
-        "gaapQuarters": [
-          {
-            "end": "2025-12-31",
-            "eps": 1.92,
-            "src": "Yahoo"
-          },
-          {
-            "end": "2026-03-31",
-            "eps": 2.15,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-06-30",
-            "eps": 3.43,
-            "src": "SEC 10-Q"
-          },
-          {
-            "end": "2026-09-30",
-            "eps": 3.38,
-            "src": "SEC 10-Q"
-          }
-        ],
-        "fy0": 12.0242,
-        "fy0End": "2026-12-31",
-        "fy1": 13.1706,
-        "fy1End": "2027-12-31",
-        "analysts": 29
-      },
-      "price": 366.63,
-      "close": 363.24,
-      "session": "post",
-      "sessionTime": "2026-11-27T21:50:30.000Z",
-      "mcap": 88573432438
+      "price": 105.9,
+      "close": 105.9,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 110050561625
     },
     {
       "t": "ECL",
       "name": "Ecolab",
       "sector": "Materials",
-      "rank": 4,
+      "rank": 3,
       "ttmEps": 7.35,
-      "fwdEps": 9.3413,
+      "fwdEps": 9.3438,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -5282,11 +5235,58 @@
         "fy1End": "2027-12-31",
         "analysts": 24
       },
-      "price": 311.67,
-      "close": 311.67,
+      "price": 311.18,
+      "close": 311.18,
       "session": "regular",
-      "sessionTime": "2026-11-27T18:00:02.000Z",
-      "mcap": 87413399552
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 87275961902
+    },
+    {
+      "t": "SHW",
+      "name": "Sherwin-Williams",
+      "sector": "Materials",
+      "rank": 4,
+      "ttmEps": 10.88,
+      "fwdEps": 13.076,
+      "earnings": {
+        "lastQuarter": "Sep 2026",
+        "lastReported": "2026-10-27",
+        "next": "2027-01-26",
+        "nextConfirmed": true,
+        "ttmBasis": "4 reported quarters",
+        "gaapQuarters": [
+          {
+            "end": "2025-12-31",
+            "eps": 1.92,
+            "src": "Yahoo"
+          },
+          {
+            "end": "2026-03-31",
+            "eps": 2.15,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-06-30",
+            "eps": 3.43,
+            "src": "SEC 10-Q"
+          },
+          {
+            "end": "2026-09-30",
+            "eps": 3.38,
+            "src": "SEC 10-Q"
+          }
+        ],
+        "fy0": 12.0242,
+        "fy0End": "2026-12-31",
+        "fy1": 13.1706,
+        "fy1End": "2027-12-31",
+        "analysts": 29
+      },
+      "price": 360.05,
+      "close": 360.05,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:09.000Z",
+      "mcap": 86983786336
     },
     {
       "t": "FCX",
@@ -5294,7 +5294,7 @@
       "sector": "Materials",
       "rank": 5,
       "ttmEps": 2.38,
-      "fwdEps": 4.1006,
+      "fwdEps": 4.1026,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -5329,11 +5329,11 @@
         "fy1End": "2027-12-31",
         "analysts": 16
       },
-      "price": 51.33,
-      "close": 50.77,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T03:24:19.000Z",
-      "mcap": 73655265931
+      "price": 50.73,
+      "close": 50.73,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:07.000Z",
+      "mcap": 72794310119
     },
     {
       "t": "APD",
@@ -5341,7 +5341,7 @@
       "sector": "Materials",
       "rank": 6,
       "ttmEps": 2.38,
-      "fwdEps": 14.5688,
+      "fwdEps": 14.571,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
@@ -5376,11 +5376,11 @@
         "fy1End": "2028-09-30",
         "analysts": 22
       },
-      "price": 319.5,
-      "close": 319.09,
-      "session": "post",
-      "sessionTime": "2026-11-27T20:36:16.000Z",
-      "mcap": 71150539107
+      "price": 318.39,
+      "close": 318.39,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 70903353248
     },
     {
       "t": "CRH",
@@ -5388,7 +5388,7 @@
       "sector": "Materials",
       "rank": 7,
       "ttmEps": 5.32,
-      "fwdEps": 5.9296,
+      "fwdEps": 5.9307,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -5423,11 +5423,11 @@
         "fy1End": "2027-12-31",
         "analysts": 15
       },
-      "price": 97.11,
-      "close": 98.11,
-      "session": "post",
-      "sessionTime": "2026-11-27T20:58:11.000Z",
-      "mcap": 64600556150
+      "price": 97.04,
+      "close": 97.04,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:10.000Z",
+      "mcap": 64553988161
     },
     {
       "t": "NUE",
@@ -5435,7 +5435,7 @@
       "sector": "Materials",
       "rank": 8,
       "ttmEps": 15.71,
-      "fwdEps": 23.4265,
+      "fwdEps": 23.4339,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-26",
@@ -5470,11 +5470,11 @@
         "fy1End": "2027-12-31",
         "analysts": 12
       },
-      "price": 256.75,
-      "close": 256.75,
-      "session": "overnight",
-      "sessionTime": "2026-11-30T01:15:59.000Z",
-      "mcap": 57754419200
+      "price": 258.34,
+      "close": 258.34,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:05.000Z",
+      "mcap": 58112079300
     },
     {
       "t": "MLM",
@@ -5482,7 +5482,7 @@
       "sector": "Materials",
       "rank": 9,
       "ttmEps": 37.79,
-      "fwdEps": 17.5612,
+      "fwdEps": 17.5667,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-04",
@@ -5517,11 +5517,11 @@
         "fy1End": "2027-12-31",
         "analysts": 19
       },
-      "price": 542.57,
-      "close": 542.57,
-      "session": "post",
-      "sessionTime": "2026-11-27T18:02:05.000Z",
-      "mcap": 38586757120
+      "price": 544.3,
+      "close": 544.3,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:32:06.000Z",
+      "mcap": 38709795047
     },
     {
       "t": "VMC",
@@ -5529,7 +5529,7 @@
       "sector": "Materials",
       "rank": 10,
       "ttmEps": 8.45,
-      "fwdEps": 9.9774,
+      "fwdEps": 9.9799,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -5564,11 +5564,11 @@
         "fy1End": "2027-12-31",
         "analysts": 22
       },
-      "price": 295.05,
-      "close": 295.05,
-      "session": "post",
-      "sessionTime": "2026-11-27T19:52:17.000Z",
-      "mcap": 37868019712
+      "price": 292.84,
+      "close": 292.84,
+      "session": "regular",
+      "sessionTime": "2026-11-30T20:31:09.000Z",
+      "mcap": 37584381254
     }
   ]
 }
