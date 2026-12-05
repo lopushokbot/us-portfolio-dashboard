@@ -1,68 +1,68 @@
 {
   "meta": {
-    "pricesAsOf": "December 4, 2026 at 07:30 Dubai",
-    "pricesAsOfISO": "2026-12-04T03:30:26.195Z",
-    "priceSource": "Yahoo Finance (last trade 2026-12-04 03:30 UTC)",
-    "earningsAsOf": "2026-12-04",
-    "indicesAsOf": "2026-12-04",
+    "pricesAsOf": "December 5, 2026 at 07:30 Dubai",
+    "pricesAsOfISO": "2026-12-05T03:30:21.688Z",
+    "priceSource": "Yahoo Finance (last trade 2026-12-05 00:59 UTC)",
+    "earningsAsOf": "2026-12-05",
+    "indicesAsOf": "2026-12-05",
     "sectorsAll": {
       "secIT": {
-        "t": 26.89,
-        "f": 16.34,
+        "t": 25.68,
+        "f": 15.66,
         "n": 76
       },
       "secEnergy": {
-        "t": 13.93,
-        "f": 11.47,
+        "t": 13.94,
+        "f": 11.49,
         "n": 21
       },
       "secUtil": {
-        "t": 18.56,
-        "f": 17.21,
+        "t": 18.46,
+        "f": 17.1,
         "n": 31
       },
       "secCD": {
-        "t": 29.34,
-        "f": 26.54,
+        "t": 29,
+        "f": 26.2,
         "n": 47
       },
       "secInd": {
-        "t": 27.64,
-        "f": 22.63,
+        "t": 27.45,
+        "f": 22.41,
         "n": 83
       },
       "secFin": {
-        "t": 16.91,
-        "f": 14.91,
+        "t": 16.84,
+        "f": 14.86,
         "n": 76
       },
       "secHC": {
-        "t": 35.42,
-        "f": 19.14,
+        "t": 36.1,
+        "f": 19.45,
         "n": 60
       },
       "secComm": {
-        "t": 16.51,
-        "f": 16.69,
+        "t": 16.3,
+        "f": 16.4,
         "n": 19
       },
       "secStaples": {
-        "t": 31.46,
-        "f": 24.58,
+        "t": 31.37,
+        "f": 24.79,
         "n": 33
       },
       "secMat": {
-        "t": 29.57,
-        "f": 17.28,
+        "t": 29.65,
+        "f": 17.46,
         "n": 24
       },
       "secRE": {
-        "t": 36.63,
-        "f": 37.73,
+        "t": 37,
+        "f": 38.07,
         "n": 30
       }
     },
-    "earningsUpdatedISO": "2026-12-04T03:30:26.260Z",
+    "earningsUpdatedISO": "2026-12-05T03:30:21.777Z",
     "recentReports": [
       {
         "text": "NVDA Oct 2026 (reported 2026-11-17)",
@@ -135,26 +135,26 @@
       "key": "spx",
       "name": "S&P 500",
       "yahoo": "^GSPC",
-      "price": 7405.98,
+      "price": 7297.07,
       "trailing": {
-        "pe": 23.83,
-        "level": 7405.98,
-        "date": "2026-12-04",
+        "pe": 23.43,
+        "level": 7297.07,
+        "date": "2026-12-05",
         "n": 500,
         "coverage": 1,
         "losers": 23,
-        "exLoss": 22.92,
+        "exLoss": 22.55,
         "source": "Bottom-up from 500 constituents (Yahoo Finance consensus)",
         "basis": "GAAP TTM"
       },
       "forward": {
-        "pe": 17.86,
-        "level": 7405.98,
-        "date": "2026-12-04",
+        "pe": 17.57,
+        "level": 7297.07,
+        "date": "2026-12-05",
         "n": 500,
         "coverage": 1,
         "losers": 2,
-        "exLoss": 17.82,
+        "exLoss": 17.53,
         "source": "Bottom-up from 500 constituents (Yahoo Finance consensus)",
         "basis": "NTM consensus"
       }
@@ -163,26 +163,26 @@
       "key": "ndx",
       "name": "Nasdaq-100",
       "yahoo": "^NDX",
-      "price": 27610.99,
+      "price": 26895.39,
       "trailing": {
-        "pe": 27.74,
-        "level": 27610.99,
-        "date": "2026-12-04",
+        "pe": 27.02,
+        "level": 26895.39,
+        "date": "2026-12-05",
         "n": 100,
         "coverage": 1,
         "losers": 9,
-        "exLoss": 26.15,
+        "exLoss": 25.44,
         "source": "Bottom-up from 100 constituents (Yahoo Finance consensus)",
         "basis": "GAAP TTM"
       },
       "forward": {
-        "pe": 19.55,
-        "level": 27610.99,
-        "date": "2026-12-04",
+        "pe": 18.97,
+        "level": 26895.39,
+        "date": "2026-12-05",
         "n": 100,
         "coverage": 1,
         "losers": 3,
-        "exLoss": 19.43,
+        "exLoss": 18.85,
         "source": "Bottom-up from 100 constituents (Yahoo Finance consensus)",
         "basis": "NTM consensus"
       }
@@ -192,10 +192,10 @@
     {
       "t": "NVDA",
       "name": "Nvidia",
-      "price": 145.79,
+      "price": 133.63,
       "group": "mag7",
       "ttmEps": 9.31,
-      "fwdEps": 15.5046,
+      "fwdEps": 15.5236,
       "growth": {
         "pct": 14,
         "basis": "lt",
@@ -223,7 +223,7 @@
           {
             "end": "2026-01-25",
             "eps": 1.76,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-04-26",
@@ -236,9 +236,9 @@
             "src": "SEC 10-Q"
           },
           {
-            "end": "2026-10-31",
+            "end": "2026-10-26",
             "eps": 2.7,
-            "src": "Yahoo"
+            "src": "SEC 8-K"
           }
         ],
         "quarters": [
@@ -268,16 +268,16 @@
         "fy1": 16.6053,
         "fy1End": "2028-01-31",
         "analysts": 55,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 150.57,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:24.000Z"
+      "close": 138.81,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:59.000Z"
     },
     {
       "t": "NU",
       "name": "Nu Holdings",
-      "price": 12.06,
+      "price": 11.94,
       "group": "banks",
       "metric": "pb",
       "bvps": 2.964,
@@ -333,21 +333,21 @@
         "fy1": 1.0497,
         "fy1End": "2027-12-31",
         "analysts": 18,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "ttmEps": 0.78,
-      "fwdEps": 1.0354,
-      "close": 12.16,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:20:51.000Z"
+      "ttmEps": 0.8,
+      "fwdEps": 1.0359,
+      "close": 11.99,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:58:43.000Z"
     },
     {
       "t": "CRCL",
       "name": "Circle",
-      "price": 45.54,
+      "price": 43.23,
       "group": "payments",
-      "ttmEps": 1.66,
-      "fwdEps": 1.2949,
+      "ttmEps": 2.32,
+      "fwdEps": 1.2837,
       "growth": {
         "pct": 14.5,
         "basis": "lt",
@@ -375,8 +375,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 0.43,
-            "src": "Yahoo"
+            "eps": 1.09,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -416,24 +416,24 @@
             "adjEps": 0.43
           }
         ],
-        "fy0": 1.2539,
+        "fy0": 1.2679,
         "fy0End": "2026-12-31",
-        "fy1": 1.2982,
+        "fy1": 1.2849,
         "fy1End": "2027-12-31",
         "analysts": 24,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 45.61,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:14.000Z"
+      "close": 44.7,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:44.000Z"
     },
     {
       "t": "VST",
       "name": "Vistra",
-      "price": 131.46,
+      "price": 126.93,
       "group": "secUtil",
       "ttmEps": 7.4,
-      "fwdEps": 10.2487,
+      "fwdEps": 10.2516,
       "growth": {
         "pct": 16.5,
         "basis": "lt",
@@ -506,19 +506,19 @@
         "fy1": 10.3252,
         "fy1End": "2027-12-31",
         "analysts": 10,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 133.72,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:20:54.000Z"
+      "close": 129.05,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:02.000Z"
     },
     {
       "t": "MU",
       "name": "Micron",
-      "price": 738.59,
+      "price": 710.1,
       "group": "secIT",
-      "ttmEps": 74.21,
-      "fwdEps": 182.2661,
+      "ttmEps": 74.27,
+      "fwdEps": 182.3462,
       "growth": {
         "pct": 32.6,
         "basis": "lt",
@@ -560,8 +560,8 @@
           },
           {
             "end": "2026-09-03",
-            "eps": 32.87,
-            "src": "Yahoo"
+            "eps": 32.93,
+            "src": "SEC 10-K"
           }
         ],
         "quarters": [
@@ -591,19 +591,19 @@
         "fy1": 203.8869,
         "fy1End": "2028-08-31",
         "analysts": 36,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 761.1,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:19.000Z"
+      "close": 727.08,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:59.000Z"
     },
     {
       "t": "SNDK",
       "name": "Sandisk",
-      "price": 98.16,
+      "price": 98.35,
       "group": "secIT",
-      "ttmEps": 124.75,
-      "fwdEps": 31.4493,
+      "ttmEps": 125.12,
+      "fwdEps": 31.4687,
       "growth": {
         "pct": 48.2,
         "basis": "lt",
@@ -641,8 +641,8 @@
           },
           {
             "end": "2026-07-03",
-            "eps": 43.97,
-            "src": "Yahoo"
+            "eps": 44.34,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-10-02",
@@ -677,19 +677,19 @@
         "fy1": 35.4795,
         "fy1End": "2028-06-30",
         "analysts": 20,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 101.12,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:23.000Z"
+      "close": 102.46,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:59.000Z"
     },
     {
       "t": "TSM",
       "name": "TSMC (ADR)",
-      "price": 365.74,
+      "price": 352.09,
       "group": "secIT",
-      "ttmEps": 15.66,
-      "fwdEps": 22.9807,
+      "ttmEps": 14.71,
+      "fwdEps": 22.9969,
       "growth": {
         "pct": 28.9,
         "basis": "lt",
@@ -741,19 +741,19 @@
         "fy1": 23.4153,
         "fy1End": "2027-12-31",
         "analysts": 13,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 376.05,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:18.000Z"
+      "close": 358.41,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:58.000Z"
     },
     {
       "t": "GOOG",
       "name": "Alphabet",
-      "price": 282.84,
+      "price": 278.11,
       "group": "mag7",
       "ttmEps": 19.16,
-      "fwdEps": 15.2206,
+      "fwdEps": 15.2276,
       "growth": {
         "pct": 16.8,
         "basis": "lt",
@@ -774,14 +774,14 @@
         "lastQuarterEnd": "2026-09-30",
         "lastReported": "2026-10-28",
         "next": "2027-02-03",
-        "nextConfirmed": false,
+        "nextConfirmed": true,
         "adjTtm": 19.16,
         "ttmBasis": "4 reported quarters",
         "gaapQuarters": [
           {
             "end": "2025-12-31",
             "eps": 2.82,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -826,19 +826,19 @@
         "fy1": 15.4072,
         "fy1End": "2027-12-31",
         "analysts": 25,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 287.74,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:00.000Z"
+      "close": 281.75,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:45.000Z"
     },
     {
       "t": "AMZN",
       "name": "Amazon",
-      "price": 254.63,
+      "price": 252,
       "group": "mag7",
       "ttmEps": 12.37,
-      "fwdEps": 10.8269,
+      "fwdEps": 10.8211,
       "growth": {
         "pct": 16.1,
         "basis": "lt",
@@ -866,7 +866,7 @@
           {
             "end": "2025-12-31",
             "eps": 1.95,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -911,19 +911,19 @@
         "fy1": 10.6705,
         "fy1End": "2027-12-31",
         "analysts": 58,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 258.78,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:28:41.000Z"
+      "close": 254.52,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:50.000Z"
     },
     {
       "t": "MSFT",
       "name": "Microsoft",
-      "price": 459.92,
+      "price": 446.49,
       "group": "mag7",
       "ttmEps": 19.16,
-      "fwdEps": 21.8851,
+      "fwdEps": 21.8966,
       "growth": {
         "pct": 15.9,
         "basis": "lt",
@@ -961,7 +961,7 @@
           {
             "end": "2026-06-30",
             "eps": 4.81,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-09-30",
@@ -996,19 +996,19 @@
         "fy1": 24.2636,
         "fy1End": "2028-06-30",
         "analysts": 33,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 467.11,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:14.000Z"
+      "close": 450,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:59.000Z"
     },
     {
       "t": "META",
       "name": "Meta",
-      "price": 618.88,
+      "price": 617.9,
       "group": "mag7",
-      "ttmEps": 29.33,
-      "fwdEps": 33.4444,
+      "ttmEps": 29.32,
+      "fwdEps": 33.4575,
       "growth": {
         "pct": 20.6,
         "basis": "lt",
@@ -1035,8 +1035,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 8.88,
-            "src": "Yahoo"
+            "eps": 8.87,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1081,19 +1081,19 @@
         "fy1": 33.7966,
         "fy1End": "2027-12-31",
         "analysts": 56,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 627.51,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:11.000Z"
+      "close": 625.7,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:41.000Z"
     },
     {
       "t": "OXY",
       "name": "Occidental",
-      "price": 54.86,
+      "price": 54.65,
       "group": "secEnergy",
       "ttmEps": 7.42,
-      "fwdEps": 5.3775,
+      "fwdEps": 5.4784,
       "growth": {
         "pct": 10.4,
         "basis": "lt",
@@ -1121,7 +1121,7 @@
           {
             "end": "2025-12-31",
             "eps": -0.07,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1161,24 +1161,24 @@
             "adjEps": 0.31
           }
         ],
-        "fy0": 7.3172,
+        "fy0": 7.3276,
         "fy0End": "2026-12-31",
-        "fy1": 5.2236,
+        "fy1": 5.3376,
         "fy1End": "2027-12-31",
         "analysts": 25,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 55,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:15:51.000Z"
+      "close": 54.56,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:58:04.000Z"
     },
     {
       "t": "XOM",
       "name": "Exxon Mobil",
-      "price": 161.72,
+      "price": 162.5,
       "group": "secEnergy",
-      "ttmEps": 9.73,
-      "fwdEps": 12.5712,
+      "ttmEps": 9.72,
+      "fwdEps": 12.5633,
       "growth": {
         "pct": 13.7,
         "basis": "lt",
@@ -1201,7 +1201,7 @@
         "next": "2027-01-29",
         "nextConfirmed": true,
         "adjTtm": 10.62,
-        "ttmBasis": "4 reported quarters",
+        "ttmBasis": "yahoo-quote",
         "gaapQuarters": [
           {
             "end": "2025-12-31",
@@ -1246,24 +1246,24 @@
             "adjEps": 1.71
           }
         ],
-        "fy0": 13.6545,
+        "fy0": 13.5874,
         "fy0End": "2026-12-31",
         "fy1": 12.4852,
         "fy1End": "2027-12-31",
         "analysts": 24,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 161.37,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:27:13.000Z"
+      "close": 162.3,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:51:46.000Z"
     },
     {
       "t": "NKE",
       "name": "Nike",
-      "price": 35.95,
+      "price": 34.58,
       "group": "secCD",
       "ttmEps": 2.08,
-      "fwdEps": 1.2986,
+      "fwdEps": 1.2988,
       "growth": {
         "pct": 7,
         "basis": "lt",
@@ -1301,7 +1301,7 @@
           {
             "end": "2026-05-31",
             "eps": 0.72,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-08-31",
@@ -1336,19 +1336,19 @@
         "fy1": 1.3405,
         "fy1End": "2028-05-31",
         "analysts": 40,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 36.07,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:22:46.000Z"
+      "close": 34.74,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:29.000Z"
     },
     {
       "t": "UBER",
       "name": "Uber",
-      "price": 64.93,
+      "price": 64.31,
       "group": "secInd",
-      "ttmEps": 1.69,
-      "fwdEps": 4.2539,
+      "ttmEps": 1.71,
+      "fwdEps": 4.2589,
       "growth": {
         "pct": 14.7,
         "basis": "lt",
@@ -1376,8 +1376,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 0.14,
-            "src": "Yahoo"
+            "eps": 0.16,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1422,20 +1422,20 @@
         "fy1": 4.3877,
         "fy1End": "2027-12-31",
         "analysts": 37,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 65.34,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:17:47.000Z"
+      "close": 64.56,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:56:33.000Z"
     }
   ],
   "peers": [
     {
       "t": "AAPL",
       "name": "Apple",
-      "price": 344.23,
+      "price": 344.94,
       "ttmEps": 8.97,
-      "fwdEps": 9.6389,
+      "fwdEps": 9.6421,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastQuarterEnd": "2026-09-26",
@@ -1493,18 +1493,18 @@
         "fy1": 10.5991,
         "fy1End": "2028-09-30",
         "analysts": 35,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 346.85,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:03.000Z"
+      "close": 345.87,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:58:20.000Z"
     },
     {
       "t": "TSLA",
       "name": "Tesla",
-      "price": 416,
+      "price": 405.32,
       "ttmEps": 0.91,
-      "fwdEps": 2.1318,
+      "fwdEps": 2.134,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastQuarterEnd": "2026-09-30",
@@ -1517,7 +1517,7 @@
           {
             "end": "2025-12-31",
             "eps": 0.24,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1557,23 +1557,23 @@
             "adjEps": 0.31
           }
         ],
-        "fy0": 1.7287,
+        "fy0": 1.7275,
         "fy0End": "2026-12-31",
-        "fy1": 2.1638,
+        "fy1": 2.165,
         "fy1End": "2027-12-31",
         "analysts": 33,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 424.76,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:30:21.000Z"
+      "close": 410.65,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:56.000Z"
     },
     {
       "t": "V",
       "name": "Visa",
-      "price": 430.99,
-      "ttmEps": 12.33,
-      "fwdEps": 15.4129,
+      "price": 431.5,
+      "ttmEps": 12.32,
+      "fwdEps": 15.4137,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastQuarterEnd": "2026-09-30",
@@ -1581,7 +1581,7 @@
         "next": "2027-01-26",
         "nextConfirmed": false,
         "adjTtm": 13.28,
-        "ttmBasis": "4 reported quarters",
+        "ttmBasis": "yahoo-quote",
         "gaapQuarters": [
           {
             "end": "2025-12-31",
@@ -1626,23 +1626,23 @@
             "adjEps": 3.17
           }
         ],
-        "fy0": 15.0353,
+        "fy0": 15.0293,
         "fy0End": "2027-09-30",
-        "fy1": 17.1446,
+        "fy1": 17.1439,
         "fy1End": "2028-09-30",
-        "analysts": 33,
-        "updated": "2026-12-04"
+        "analysts": 34,
+        "updated": "2026-12-05"
       },
-      "close": 430.33,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:27:13.000Z"
+      "close": 430.97,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:54:22.000Z"
     },
     {
       "t": "MA",
       "name": "Mastercard",
-      "price": 666.31,
+      "price": 667.01,
       "ttmEps": 19.12,
-      "fwdEps": 22.9597,
+      "fwdEps": 22.9682,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastQuarterEnd": "2026-09-30",
@@ -1655,7 +1655,7 @@
           {
             "end": "2025-12-31",
             "eps": 4.52,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1700,16 +1700,16 @@
         "fy1": 23.1899,
         "fy1End": "2027-12-31",
         "analysts": 42,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "close": 666.83,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:19:08.000Z"
+      "close": 668.06,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:39:11.000Z"
     },
     {
       "t": "JPM",
       "name": "JPMorgan Chase",
-      "price": 320.41,
+      "price": 317,
       "metric": "pb",
       "bvps": 132.297,
       "earnings": {
@@ -1723,8 +1723,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 4.63,
-            "src": "Yahoo"
+            "eps": 4.64,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1766,21 +1766,21 @@
         ],
         "fy0": 23.9132,
         "fy0End": "2026-12-31",
-        "fy1": 25.6804,
+        "fy1": 25.6672,
         "fy1End": "2027-12-31",
         "analysts": 16,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "ttmEps": 23.84,
-      "fwdEps": 25.5504,
-      "close": 320.91,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:23:52.000Z"
+      "ttmEps": 23.85,
+      "fwdEps": 25.5431,
+      "close": 317.85,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:52:24.000Z"
     },
     {
       "t": "BAC",
       "name": "Bank of America",
-      "price": 47.29,
+      "price": 46.65,
       "metric": "pb",
       "bvps": 39.255,
       "earnings": {
@@ -1794,8 +1794,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 0.98,
-            "src": "Yahoo"
+            "eps": 0.97,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1835,23 +1835,23 @@
             "adjEps": 0.98
           }
         ],
-        "fy0": 4.3735,
+        "fy0": 4.3713,
         "fy0End": "2026-12-31",
-        "fy1": 5.0936,
+        "fy1": 5.0907,
         "fy1End": "2027-12-31",
         "analysts": 17,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "ttmEps": 4.21,
-      "fwdEps": 5.0407,
-      "close": 47.49,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:28:42.000Z"
+      "ttmEps": 4.2,
+      "fwdEps": 5.0397,
+      "close": 46.8,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:27.000Z"
     },
     {
       "t": "WFC",
       "name": "Wells Fargo",
-      "price": 81.28,
+      "price": 80.22,
       "metric": "pb",
       "bvps": 52.858,
       "earnings": {
@@ -1866,7 +1866,7 @@
           {
             "end": "2025-12-31",
             "eps": 1.62,
-            "src": "Yahoo"
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1906,23 +1906,23 @@
             "adjEps": 1.76
           }
         ],
-        "fy0": 7.3408,
+        "fy0": 7.3417,
         "fy0End": "2026-12-31",
-        "fy1": 8.0475,
+        "fy1": 8.0482,
         "fy1End": "2027-12-31",
         "analysts": 22,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
       "ttmEps": 7.09,
-      "fwdEps": 7.9956,
-      "close": 81.06,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:09:34.000Z"
+      "fwdEps": 7.9982,
+      "close": 80.59,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:28:00.000Z"
     },
     {
       "t": "GS",
       "name": "Goldman Sachs",
-      "price": 836,
+      "price": 815.7,
       "metric": "pb",
       "bvps": 366.927,
       "earnings": {
@@ -1936,8 +1936,8 @@
         "gaapQuarters": [
           {
             "end": "2025-12-31",
-            "eps": 14.01,
-            "src": "Yahoo"
+            "eps": 13.99,
+            "src": "SEC 10-K"
           },
           {
             "end": "2026-03-31",
@@ -1977,18 +1977,18 @@
             "adjEps": 14.01
           }
         ],
-        "fy0": 71.5717,
+        "fy0": 71.525,
         "fy0End": "2026-12-31",
-        "fy1": 74.7251,
+        "fy1": 74.6576,
         "fy1End": "2027-12-31",
         "analysts": 24,
-        "updated": "2026-12-04"
+        "updated": "2026-12-05"
       },
-      "ttmEps": 69.55,
-      "fwdEps": 74.4933,
-      "close": 842.57,
-      "session": "overnight",
-      "sessionTime": "2026-12-04T03:20:25.000Z"
+      "ttmEps": 69.53,
+      "fwdEps": 74.4359,
+      "close": 819.5,
+      "session": "post",
+      "sessionTime": "2026-12-05T00:59:54.000Z"
     }
   ],
   "groups": {
@@ -2027,42 +2027,42 @@
     "secIT": {
       "label": "S&P 500 Information Technology",
       "short": "Info Tech sector",
-      "t": 26.89,
-      "f": 16.34,
+      "t": 25.68,
+      "f": 15.66,
       "n": 76,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-05"
     },
     "secUtil": {
       "label": "S&P 500 Utilities",
       "short": "Utilities sector",
-      "t": 18.56,
-      "f": 17.21,
+      "t": 18.46,
+      "f": 17.1,
       "n": 31,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-05"
     },
     "secEnergy": {
       "label": "S&P 500 Energy",
       "short": "Energy sector",
-      "t": 13.93,
-      "f": 11.47,
+      "t": 13.94,
+      "f": 11.49,
       "n": 21,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-05"
     },
     "secCD": {
       "label": "S&P 500 Consumer Discretionary",
       "short": "Cons. Disc. sector",
-      "t": 29.34,
-      "f": 26.54,
+      "t": 29,
+      "f": 26.2,
       "n": 47,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-05"
     },
     "secInd": {
       "label": "S&P 500 Industrials",
       "short": "Industrials sector",
-      "t": 27.64,
-      "f": 22.63,
+      "t": 27.45,
+      "f": 22.41,
       "n": 83,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-05"
     }
   },
   "notes": [
