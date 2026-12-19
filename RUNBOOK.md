@@ -3,7 +3,7 @@
 ## View locally
 
 ```bash
-cd /Users/iibot/Documents/ppppp/workspace/us-portfolio-dashboard
+cd /Users/iibot/hub/projects/us-portfolio-dashboard
 python3 -m http.server 8734
 # open http://localhost:8734/
 ```
@@ -64,7 +64,7 @@ Research JSON snapshots from each pass go in `data/` for provenance.
 ## Deploy changes manually
 
 ```bash
-cd /Users/iibot/Documents/ppppp/workspace/us-portfolio-dashboard
+cd /Users/iibot/hub/projects/us-portfolio-dashboard
 git pull --rebase   # the bot commits daily — always pull first
 # edit data.json / index.html
 git add -A && git commit -m "…" && git push
