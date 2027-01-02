@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2027-01-01",
-    "asOfISO": "2027-01-01T03:31:45.854Z",
-    "pricesAsOf": "January 1, 2027 at 07:31 Dubai",
+    "asOf": "2027-01-02",
+    "asOfISO": "2027-01-02T03:31:18.416Z",
+    "pricesAsOf": "January 2, 2027 at 07:31 Dubai",
     "spx": {
-      "t": 23.02,
+      "t": 22.99,
       "f": 17.28,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "level": 7265.61
     },
     "universe": "503 S&P 500 members (Wikipedia), GICS sectors",
@@ -139,15 +139,15 @@
       "name": "Information Technology",
       "short": "Info Tech",
       "all": {
-        "t": 24.84,
-        "f": 15.44,
+        "t": 24.87,
+        "f": 15.43,
         "n": 76
       },
       "top": {
         "t": 23.5,
-        "f": 14.59,
+        "f": 14.58,
         "medT": 36.68,
-        "medF": 22.04,
+        "medF": 22.03,
         "cap": 16702230672816,
         "share": 0.75,
         "losersT": 0,
@@ -172,14 +172,14 @@
       "short": "Comm. Services",
       "all": {
         "t": 16.99,
-        "f": 16.81,
+        "f": 16.8,
         "n": 19
       },
       "top": {
         "t": 16.87,
         "f": 17.66,
         "medT": 16.21,
-        "medF": 16.7,
+        "medF": 16.69,
         "cap": 6580735578054,
         "share": 0.96,
         "losersT": 1,
@@ -203,8 +203,8 @@
       "name": "Consumer Discretionary",
       "short": "Cons. Discretionary",
       "all": {
-        "t": 29.02,
-        "f": 26.02,
+        "t": 28.99,
+        "f": 26.01,
         "n": 48
       },
       "top": {
@@ -235,12 +235,12 @@
       "name": "Financials",
       "short": "Financials",
       "all": {
-        "t": 16.55,
+        "t": 16.43,
         "f": 14.49,
         "n": 77
       },
       "top": {
-        "t": 16.34,
+        "t": 16.32,
         "f": 16.06,
         "medT": 12.86,
         "medF": 11.95,
@@ -267,8 +267,8 @@
       "name": "Health Care",
       "short": "Health Care",
       "all": {
-        "t": 34.95,
-        "f": 18.76,
+        "t": 34.89,
+        "f": 18.75,
         "n": 60
       },
       "top": {
@@ -299,7 +299,7 @@
       "name": "Industrials",
       "short": "Industrials",
       "all": {
-        "t": 26.75,
+        "t": 26.7,
         "f": 21.51,
         "n": 83
       },
@@ -307,7 +307,7 @@
         "t": 26.49,
         "f": 25.18,
         "medT": 25.33,
-        "medF": 25.1,
+        "medF": 25.09,
         "cap": 1959520243418,
         "share": 0.36,
         "losersT": 0,
@@ -331,13 +331,13 @@
       "name": "Consumer Staples",
       "short": "Cons. Staples",
       "all": {
-        "t": 30.01,
-        "f": 23.82,
+        "t": 30.06,
+        "f": 23.77,
         "n": 33
       },
       "top": {
         "t": 31.4,
-        "f": 27.25,
+        "f": 27.24,
         "medT": 27.11,
         "medF": 23.43,
         "cap": 3086172633997,
@@ -363,8 +363,8 @@
       "name": "Energy",
       "short": "Energy",
       "all": {
-        "t": 14.18,
-        "f": 12.03,
+        "t": 14.11,
+        "f": 12.15,
         "n": 22
       },
       "top": {
@@ -395,12 +395,12 @@
       "name": "Utilities",
       "short": "Utilities",
       "all": {
-        "t": 18.13,
-        "f": 16.69,
+        "t": 18.16,
+        "f": 16.68,
         "n": 30
       },
       "top": {
-        "t": 18.52,
+        "t": 18.59,
         "f": 17.78,
         "medT": 19.45,
         "medF": 17.8,
@@ -427,8 +427,8 @@
       "name": "Real Estate",
       "short": "Real Estate",
       "all": {
-        "t": 34.97,
-        "f": 37.44,
+        "t": 34.98,
+        "f": 36.93,
         "n": 29
       },
       "top": {
@@ -459,7 +459,7 @@
       "name": "Materials",
       "short": "Materials",
       "all": {
-        "t": 26.84,
+        "t": 26.79,
         "f": 16.27,
         "n": 23
       },
@@ -494,7 +494,7 @@
       "sector": "Information Technology",
       "rank": 1,
       "ttmEps": 8.97,
-      "fwdEps": 9.7318,
+      "fwdEps": 9.7349,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-02",
@@ -541,7 +541,7 @@
       "sector": "Information Technology",
       "rank": 2,
       "ttmEps": 19.16,
-      "fwdEps": 22.2093,
+      "fwdEps": 22.2208,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -588,7 +588,7 @@
       "sector": "Information Technology",
       "rank": 3,
       "ttmEps": 9.31,
-      "fwdEps": 16.0695,
+      "fwdEps": 16.0886,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-17",
@@ -729,7 +729,7 @@
       "sector": "Information Technology",
       "rank": 6,
       "ttmEps": 110.86,
-      "fwdEps": 189.6129,
+      "fwdEps": 189.689,
       "earnings": {
         "lastQuarter": "Nov 2026",
         "lastReported": "2026-12-17",
@@ -776,7 +776,7 @@
       "sector": "Information Technology",
       "rank": 7,
       "ttmEps": 3.76,
-      "fwdEps": 5.7182,
+      "fwdEps": 5.7197,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-12",
@@ -870,7 +870,7 @@
       "sector": "Information Technology",
       "rank": 9,
       "ttmEps": 0.57,
-      "fwdEps": 3.3855,
+      "fwdEps": 3.3797,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-18",
@@ -917,7 +917,7 @@
       "sector": "Information Technology",
       "rank": 10,
       "ttmEps": 5.86,
-      "fwdEps": 9.7745,
+      "fwdEps": 9.7818,
       "earnings": {
         "lastQuarter": "Nov 2026",
         "lastReported": "2026-12-14",
@@ -1105,7 +1105,7 @@
       "sector": "Communication Services",
       "rank": 4,
       "ttmEps": 5.63,
-      "fwdEps": 7.8755,
+      "fwdEps": 7.8782,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-17",
@@ -1528,7 +1528,7 @@
       "sector": "Consumer Discretionary",
       "rank": 3,
       "ttmEps": 14.39,
-      "fwdEps": 15.5977,
+      "fwdEps": 15.5996,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-17",
@@ -1622,7 +1622,7 @@
       "sector": "Consumer Discretionary",
       "rank": 5,
       "ttmEps": 5.51,
-      "fwdEps": 5.6597,
+      "fwdEps": 5.661,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-18",
@@ -1669,7 +1669,7 @@
       "sector": "Consumer Discretionary",
       "rank": 6,
       "ttmEps": 2.21,
-      "fwdEps": 3.3386,
+      "fwdEps": 3.3401,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-29",
@@ -1716,7 +1716,7 @@
       "sector": "Consumer Discretionary",
       "rank": 7,
       "ttmEps": 11.93,
-      "fwdEps": 12.5763,
+      "fwdEps": 12.5773,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-18",
@@ -1955,8 +1955,8 @@
       "name": "Visa",
       "sector": "Financials",
       "rank": 3,
-      "ttmEps": 12.32,
-      "fwdEps": 15.5832,
+      "ttmEps": 12.45,
+      "fwdEps": 15.5889,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-27",
@@ -2050,7 +2050,7 @@
       "sector": "Financials",
       "rank": 5,
       "ttmEps": 4.2,
-      "fwdEps": 5.0648,
+      "fwdEps": 5.0695,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-14",
@@ -2079,11 +2079,11 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 4.3489,
+        "fy0": 4.3465,
         "fy0End": "2026-12-31",
-        "fy1": 5.0648,
+        "fy1": 5.0695,
         "fy1End": "2027-12-31",
-        "analysts": 17
+        "analysts": 18
       },
       "price": 46.33,
       "close": 46.49,
@@ -3037,7 +3037,7 @@
       "sector": "Industrials",
       "rank": 6,
       "ttmEps": 17.96,
-      "fwdEps": 20.8064,
+      "fwdEps": 20.8251,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-25",
@@ -3084,7 +3084,7 @@
       "sector": "Industrials",
       "rank": 7,
       "ttmEps": 28.15,
-      "fwdEps": 33.3167,
+      "fwdEps": 33.292,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -3113,11 +3113,11 @@
             "src": "SEC 10-Q"
           }
         ],
-        "fy0": 30.6072,
+        "fy0": 30.5945,
         "fy0End": "2026-12-31",
-        "fy1": 33.3167,
+        "fy1": 33.292,
         "fy1End": "2027-12-31",
-        "analysts": 24
+        "analysts": 25
       },
       "price": 628.47,
       "close": 628.87,
@@ -3225,7 +3225,7 @@
       "sector": "Industrials",
       "rank": 10,
       "ttmEps": 11.28,
-      "fwdEps": 12.9527,
+      "fwdEps": 12.9558,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-28",
@@ -3272,7 +3272,7 @@
       "sector": "Consumer Staples",
       "rank": 1,
       "ttmEps": 2.62,
-      "fwdEps": 3.1996,
+      "fwdEps": 3.2005,
       "earnings": {
         "lastQuarter": "Oct 2026",
         "lastReported": "2026-11-19",
@@ -3319,7 +3319,7 @@
       "sector": "Consumer Staples",
       "rank": 2,
       "ttmEps": 21.92,
-      "fwdEps": 23.5393,
+      "fwdEps": 23.5451,
       "earnings": {
         "lastQuarter": "Nov 2026",
         "lastReported": "2026-12-10",
@@ -3413,7 +3413,7 @@
       "sector": "Consumer Staples",
       "rank": 4,
       "ttmEps": 6.64,
-      "fwdEps": 7.2205,
+      "fwdEps": 7.2217,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-10-22",
@@ -4211,7 +4211,7 @@
       "name": "NextEra Energy",
       "sector": "Utilities",
       "rank": 1,
-      "ttmEps": 5.58,
+      "ttmEps": 5.55,
       "fwdEps": 4.3693,
       "earnings": {
         "lastQuarter": "Sep 2026",
@@ -4258,7 +4258,7 @@
       "name": "Southern Company",
       "sector": "Utilities",
       "rank": 2,
-      "ttmEps": 4.38,
+      "ttmEps": 4.34,
       "fwdEps": 4.9541,
       "earnings": {
         "lastQuarter": "Sep 2026",
@@ -4305,7 +4305,7 @@
       "name": "Duke Energy",
       "sector": "Utilities",
       "rank": 3,
-      "ttmEps": 6.82,
+      "ttmEps": 6.83,
       "fwdEps": 7.1775,
       "earnings": {
         "lastQuarter": "Sep 2026",
@@ -4353,7 +4353,7 @@
       "sector": "Utilities",
       "rank": 4,
       "ttmEps": 12.48,
-      "fwdEps": 13.3823,
+      "fwdEps": 13.3733,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-09",
@@ -4384,9 +4384,9 @@
         ],
         "fy0": 12.6449,
         "fy0End": "2026-12-31",
-        "fy1": 13.3823,
+        "fy1": 13.3733,
         "fy1End": "2027-12-31",
-        "analysts": 24
+        "analysts": 23
       },
       "price": 265.2,
       "close": 267.2,
@@ -4446,7 +4446,7 @@
       "name": "Dominion Energy",
       "sector": "Utilities",
       "rank": 6,
-      "ttmEps": 3.06,
+      "ttmEps": 3.03,
       "fwdEps": 3.8216,
       "earnings": {
         "lastQuarter": "Sep 2026",
@@ -4540,7 +4540,7 @@
       "name": "Sempra",
       "sector": "Utilities",
       "rank": 8,
-      "ttmEps": 4.67,
+      "ttmEps": 4.63,
       "fwdEps": 5.4193,
       "earnings": {
         "lastQuarter": "Sep 2026",
@@ -5054,7 +5054,7 @@
     },
     {
       "t": "VMRK",
-      "name": "Vivmark Residential",
+      "name": "AvalonBay Communities",
       "sector": "Real Estate",
       "rank": 9,
       "ttmEps": -0.15,
@@ -5387,7 +5387,7 @@
       "sector": "Materials",
       "rank": 6,
       "ttmEps": 2.38,
-      "fwdEps": 14.6583,
+      "fwdEps": 14.6615,
       "earnings": {
         "lastQuarter": "Sep 2026",
         "lastReported": "2026-11-05",
